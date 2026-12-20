@@ -1,0 +1,27 @@
+{
+  "handle": "preanalyst",
+  "brand_name": "Pre-Analyst",
+  "timezone": "America/New_York",
+  "paused": false,
+  "posts_per_run": 1,
+  "one_post_per_day": true,
+  "graph_host": "auto",
+  "graph_version": "v26.0",
+  "image_base_url": "",
+  "ctas": {
+    "TIMELINE": {
+      "kicker": "Free",
+      "title": "Comment ==TIMELINE==",
+      "sub": "The class-by-class recruiting timeline lands in your DMs. Freshman to junior, month by month.",
+      "send_line": "Send this to the friend recruiting with you.",
+      "save_line": "Save it before application season gets loud."
+    },
+    "PLAYBOOK": {
+      "kicker": "The full system",
+      "title": "Comment ==PLAYBOOK==",
+      "sub": "Get the link to the Pre-Analyst Playbook: networking scripts, the resume, 60 technicals and the tracker.",
+      "send_line": "Send this to the friend recruiting with you.",
+      "save_line": "Save it before application season gets loud."
+    }
+  }
+}

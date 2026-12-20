@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="{{ base_href }}">
+<link rel="stylesheet" href="slides.css">
+<title>{{ post.id }}</title>
+</head>
+<body>
+{%- set arrow -%}
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+{%- endset -%}
+{%- set icon_send -%}
+<svg viewBox="0 0 24 24" fill="none" stroke="#D9F45A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3L10 14"/><path d="M21 3l-7 18-4-7-7-4 18-7z"/></svg>
+{%- endset -%}
+{%- set icon_save -%}
+<svg viewBox="0 0 24 24" fill="none" stroke="#D9F45A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>
+{%- endset -%}
+{%- set icon_follow -%}
+<svg viewBox="0 0 24 24" fill="none" stroke="#D9F45A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="4"/><path d="M2.5 21c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/><path d="M19 7v6M16 10h6"/></svg>
+{%- endset -%}
+{%- set icon_chat -%}
+<svg viewBox="0 0 24 24" fill="none" stroke="#D9F45A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>
+{%- endset -%}
+{% set n = slides|length %}
+{% for s in slides %}
+<section class="slide {{ s.theme }} {{ s.type }}" id="s{{ loop.index }}">
+  <div class="top">
+    {% if s.type in ['cover', 'cta'] %}
+      <span class="brandmark"><i></i>Pre-Analyst</span>
+      <span>{{ s.top_right }}</span>
+    {% else %}
+      <span>{{ s.kicker }}</span>
+      <span class="brandmark"><i></i>Pre-Analyst</span>
+    {% endif %}
+  </div>
+
+  <div class="content">
+  {% if s.type == 'cover' %}
+    {% if s.kicker %}<span class="pill">{{ s.kicker }}</span>{% endif %}
+    <h1>{{ s.title_html }}</h1>
+    {% if s.sub_html %}<p class="sub">{{ s.sub_html }}</p>{% endif %}
+
+  {% elif s.type == 'point' %}
+    {% if s.num %}<div class="num">{{ s.num }}</div>{% endif %}
+    {% if s.title_html %}<h2 class="t">{{ s.title_html }}</h2>{% endif %}
+    {% if s.body_html %}<div class="body">{{ s.body_html }}</div>{% endif %}
+    {% if s.note_html %}<p class="note">{{ s.note_html }}</p>{% endif %}
+
+  {% elif s.type == 'template' %}
+    {% if s.title_html %}<h2 class="t">{{ s.title_html }}</h2>{% endif %}
+    <div class="card">
+      {% if s.subject_html %}<div class="subj">Subject: <b>{{ s.subject_html }}</b></div>{% endif %}
+      <div class="mail">{{ s.mail_html }}</div>
+    </div>
+    {% if s.note_html %}<p class="note">{{ s.note_html }}</p>{% endif %}
+
+  {% elif s.type == 'compare' %}
+    {% if s.title_html %}<h2 class="t">{{ s.title_html }}</h2>{% endif %}
+    <div class="cmp">
+      <div class="h bad">{{ s.left_label }}</div><div class="h good">{{ s.right_label }}</div>
+      {% for row in s.rows_html %}<div class="c bad">{{ row[0] }}</div><div class="c good">{{ row[1] }}</div>{% endfor %}
+    </div>
+    {% if s.note_html %}<p class="note">{{ s.note_html }}</p>{% endif %}
+
+  {% elif s.type == 'timeline' %}
+    {% if s.title_html %}<h2 class="t">{{ s.title_html }}</h2>{% endif %}
+    <div class="tl">
+      {% for row in s.rows_html %}<div class="row"><div class="when">{{ row[0] }}</div><div class="what">{{ row[1] }}</div></div>{% endfor %}
+    </div>
+    {% if s.note_html %}<p class="note">{{ s.note_html }}</p>{% endif %}
+
+  {% elif s.type == 'table' %}
+    {% if s.title_html %}<h2 class="t">{{ s.title_html }}</h2>{% endif %}
+    <table class="tb">
+      {% if s.header %}<tr>{% for h in s.header %}<th>{{ h }}</th>{% endfor %}</tr>{% endif %}
+      {% for row in s.rows_html %}<tr>{% for c in row %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}
+    </table>
+    {% if s.note_html %}<p class="note">{{ s.note_html }}</p>{% endif %}
+
+  {% elif s.type == 'cta' %}
+    {% if s.kicker %}<span class="pill">{{ s.kicker }}</span>{% endif %}
+    <h2>{{ s.title_html }}</h2>
+    {% if s.sub_html %}<p class="lead">{{ s.sub_html }}</p>{% endif %}
+    <div class="acts">
+      <div class="act">{{ icon_send }}<span>{{ s.send_line }}</span></div>
+      <div class="act">{{ icon_save }}<span>{{ s.save_line }}</span></div>
+      <div class="act">{{ icon_follow }}<span>Follow @{{ handle }} for the rest of the cycle.</span></div>
+    </div>
+  {% endif %}
+  </div>
+
+  <div class="foot">
+    <span>@{{ handle }}</span>
+    {% if s.type == 'cover' %}
+      <span class="swipe">Swipe {{ arrow }}</span>
+    {% else %}
+      <span>{{ '%02d' % loop.index }} / {{ '%02d' % n }}</span>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+<script>
+function fitSlide(slide) {
+  // Start large and step down until the content fits: sparse slides get bigger text, dense ones shrink.
+  const c = slide.querySelector('.content');
+  const dark = slide.classList.contains('cover') || slide.classList.contains('cta');
+  let s = dark ? 1.06 : 1.22;
+  slide.style.setProperty('--s', s);
+  while (c.scrollHeight > c.clientHeight + 1 && s > 0.70) {
+    s = Math.round((s - 0.02) * 100) / 100;
+    slide.style.setProperty('--s', s);
+  }
+  slide.dataset.scale = String(s);
+  slide.dataset.overflow = (c.scrollHeight > c.clientHeight + 1) ? '1' : '0';
+}
+document.fonts.ready.then(() => {
+  document.querySelectorAll('.slide').forEach(fitSlide);
+  document.body.dataset.ready = '1';
+});
+</script>
+</body>
+</html>

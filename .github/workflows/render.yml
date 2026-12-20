@@ -1,0 +1,51 @@
+name: Render slides
+
+# Edit content/posts.json (or the design in brand/) on GitHub and the slide images rebuild themselves.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/posts.json"
+      - "brand/**"
+      - "config.json"
+      - "scripts/render.py"
+      - "scripts/lib.py"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Re-render every post"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install the renderer
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --quiet jinja2 playwright pillow
+
+      - name: Render changed posts
+        run: .venv/bin/python scripts/render.py ${{ inputs.force && '--force' || '' }}
+
+      - name: Commit new images
+        run: |
+          git add rendered
+          if ! git diff --cached --quiet; then
+            git config user.name "preanalyst-autopilot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "render: update slides"
+            git pull --rebase --autostash
+            git push
+          fi

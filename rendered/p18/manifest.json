@@ -1,0 +1,36 @@
+{
+  "id": "p18",
+  "hash": "a1167084d5348b6a",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Slide 1 of 6. Networking They didn’t reply. Here’s what to send. When to send it, what to say and when to stop.",
+      "scale": 1.06
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Slide 2 of 6. The schedule Day 0 - Send the first email. Day 7 - A short follow-up in the same thread. Day 14 - One last note. Then move on. Day 60+ - Try again only with something new: a deal they did, or real news from you.",
+      "scale": 1.22
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Slide 3 of 6. One week later Subject: Re: original subject Hi First name, Wanted to bump this in case it got buried. I know this time of year is busy, and even 10 minutes would help a lot. Thanks, Name",
+      "scale": 1.22
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Slide 4 of 6. Two weeks later Subject: Re: original subject Hi First name, One last note so I don’t crowd your inbox. If a call isn’t possible, is there someone on your team who might have a few minutes? Appreciate it either way, Name",
+      "scale": 1.22
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Slide 5 of 6. Silence usually means busy Analysts get buried during live deals, and a late reply is common. Keep the tone warm, keep it short and never guilt-trip. Log every send date so each follow-up goes out on time.",
+      "scale": 1.22
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Slide 6 of 6. Comment TIMELINE The class-by-class recruiting timeline lands in your DMs. Freshman to junior, month by month. Send this to the friend recruiting with you. Save it before application season gets loud.",
+      "scale": 1.06
+    }
+  ]
+}

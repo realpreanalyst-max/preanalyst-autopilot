@@ -1,0 +1,46 @@
+{
+  "id": "p05",
+  "hash": "6fc58b4121a79fdf",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Slide 1 of 8. Technicals “Walk me through a DCF” in five steps One of the most common valuation questions. An answer that takes about 60 seconds.",
+      "scale": 1.06
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Slide 2 of 8. 1 Project free cash flow Forecast unlevered free cash flow for five to ten years: EBIT × (1 − tax rate) + D&A − capex − increase in net working capital",
+      "scale": 1.22
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Slide 3 of 8. 2 Pick the discount rate Discount those cash flows at WACC, the blended cost of the company’s debt and equity. Unlevered cash flow is available to both, so you use both costs.",
+      "scale": 1.22
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Slide 4 of 8. 3 Add a terminal value Capture the value beyond the forecast with one of two methods: Perpetuity growth: final-year FCF × (1 + g) ÷ (WACC − g) Exit multiple: final-year EBITDA × a comparable multiple",
+      "scale": 1.22
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Slide 5 of 8. 4 Discount and add it up Discount each year’s cash flow and the terminal value back to today. The sum is the company’s enterprise value.",
+      "scale": 1.22
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Slide 6 of 8. 5 Bridge to a share price Subtract net debt and other non-equity claims to get equity value. Divide by diluted shares outstanding for an implied value per share.",
+      "scale": 1.22
+    },
+    {
+      "file": "07.jpg",
+      "alt": "Slide 7 of 8. The 60-second version “A DCF values a company on the present value of its future cash flows. I project unlevered free cash flow for five to ten years, estimate a terminal value with a growth rate or an exit multiple, and discount both at WACC to get enterprise value. Then I subtract net debt and divide by diluted shares for a value per share.”",
+      "scale": 1.22
+    },
+    {
+      "file": "08.jpg",
+      "alt": "Slide 8 of 8. Comment PLAYBOOK Get the link to the Pre-Analyst Playbook: networking scripts, the resume, 60 technicals and the tracker. Send this to the friend recruiting with you. Save it before application season gets loud.",
+      "scale": 1.06
+    }
+  ]
+}

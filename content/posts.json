@@ -1,0 +1,2047 @@
+{
+  "posts": [
+    {
+      "id": "p01",
+      "date": "2026-12-26",
+      "pillar": "Timeline",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Freshmen to juniors",
+          "title": "Banks hire summer interns ==a year and a half early.==",
+          "sub": "The investment banking recruiting timeline, in the order it actually happens."
+        },
+        {
+          "type": "point",
+          "kicker": "Why it starts so early",
+          "title": "The internship is the real interview",
+          "body": "Banks fill much of each full-time analyst class with their own summer interns, so they recruit for the junior-summer internship early.\n\nSummer 2028 applications opened between September 2026 and February 2027, with most landing from November to January.",
+          "note": "As of December 2026. Every bank sets its own dates."
+        },
+        {
+          "type": "timeline",
+          "kicker": "Freshman year",
+          "title": "Freshman year: build the base",
+          "rows": [
+            [
+              "Fall",
+              "Join the finance or investment banking club. Protect your GPA from week one."
+            ],
+            [
+              "Winter",
+              "Learn the three financial statements and how they connect."
+            ],
+            [
+              "Spring",
+              "Apply to freshman programs. Start one or two alumni calls a month."
+            ],
+            [
+              "Summer",
+              "A job with real responsibility. Finance helps; a bullet with a number matters more."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "kicker": "Sophomore year",
+          "title": "Sophomore year: the actual season",
+          "rows": [
+            [
+              "Aug to Sep",
+              "Resume in banker format. A target list of 30 to 50 firms."
+            ],
+            [
+              "Sep to Nov",
+              "Networking calls every week. Sophomore programs. Start technicals."
+            ],
+            [
+              "Nov to Jan",
+              "The main application wave. Apply in the first week a posting opens."
+            ],
+            [
+              "Jan to Apr",
+              "Video interviews, first rounds, superdays. Offers go out."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "kicker": "Junior year",
+          "title": "Junior year: the internship",
+          "rows": [
+            [
+              "Summer before",
+              "Any finance internship. Stay in touch with your new bank contacts."
+            ],
+            [
+              "Junior year",
+              "Keep up with the team you’ll join. Sharpen Excel and modeling."
+            ],
+            [
+              "Junior summer",
+              "The summer analyst program, usually 9 to 10 weeks."
+            ],
+            [
+              "Summer’s end",
+              "Return offers for full-time. You start after graduation."
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "Behind schedule?",
+          "title": "If you’re behind",
+          "body": "Middle-market banks and boutiques often recruit later than the big banks, and some hire off-cycle interns.\n\nJuniors without an offer: the plan is in this week’s posts."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Investment banking recruiting runs about a year and a half ahead of the internship.\n\nSummer 2028 internships (today’s sophomores) opened applications between September 2026 and February 2027, most of them November to January. A freshman who starts thinking about it junior year is a full cycle late.\n\nFreshman year builds the base. Sophomore year is the real recruiting season. Junior summer is the internship that turns into the full-time offer.\n\nDates are as of December 2026, and every bank sets its own, so check each careers site.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#ibrecruiting",
+        "#summeranalyst",
+        "#financecareers",
+        "#collegeadvice"
+      ]
+    },
+    {
+      "id": "p02",
+      "date": "2026-12-27",
+      "expires": "2027-01-10",
+      "pillar": "Timeline",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Sophomores",
+          "title": "Summer 2028 apps: ==the main wave is now.==",
+          "sub": "A cluster of deadlines lands in the first weeks of January. Here is the order to work in."
+        },
+        {
+          "type": "point",
+          "kicker": "How review works",
+          "title": "Early beats perfect",
+          "body": "Most banks review applications as they arrive and fill interview slots as they go. Last cycle, the main December to January wave closed in about six weeks.\n\nA solid application this week beats a polished one in February."
+        },
+        {
+          "type": "table",
+          "kicker": "Posted deadlines",
+          "title": "Deadlines on the board",
+          "header": [
+            "Bank",
+            "Program",
+            "Deadline"
+          ],
+          "rows": [
+            [
+              "Moelis",
+              "Most U.S. offices",
+              "Jan 3"
+            ],
+            [
+              "William Blair",
+              "2028 summer analyst",
+              "Jan 3"
+            ],
+            [
+              "BMO",
+              "2028 summer analyst",
+              "Jan 3"
+            ],
+            [
+              "Perella Weinberg",
+              "U.S. Advisory",
+              "Jan 5"
+            ],
+            [
+              "HSBC",
+              "Varies by role",
+              "Jan 1 to 12"
+            ],
+            [
+              "Lazard",
+              "2028 summer analyst",
+              "Jan 15"
+            ],
+            [
+              "Wells Fargo",
+              "2028 summer analyst",
+              "Jan 24"
+            ],
+            [
+              "Citi",
+              "2028 summer analyst",
+              "Feb 1"
+            ]
+          ],
+          "note": "As posted in early December 2026. Banks can close early, so confirm on each careers site."
+        },
+        {
+          "type": "point",
+          "kicker": "Still to come",
+          "title": "More banks open in January",
+          "body": "Several large banks have opened in early January in past cycles. Morgan Stanley’s U.S. program ran January 1 to February 15 last year.\n\n- Set job alerts on each careers site\n- Have your resume and answers ready before they open\n- Apply in the first few days"
+        },
+        {
+          "type": "point",
+          "kicker": "This week",
+          "title": "Your next seven days",
+          "body": "- Finish the resume. One page, banker format.\n- Write a two-line reason for each bank on your list.\n- Submit the applications that are already open.\n- Email two people at each bank you care most about."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Sophomores: this is your cycle.\n\nSummer 2028 investment banking applications are rolling now, and a cluster of deadlines lands in the first weeks of January. Banks review as applications arrive, so week one counts for more than polish.\n\nThe deadlines on slide 3 are as posted in early December 2026. Banks can close early, so confirm on each careers site before you plan around a date.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#ibrecruiting",
+        "#summeranalyst",
+        "#sophomoreyear",
+        "#financeinternship"
+      ]
+    },
+    {
+      "id": "p03",
+      "date": "2026-12-28",
+      "pillar": "Networking",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Networking",
+          "title": "The cold email bankers ==actually answer==",
+          "sub": "Short, specific and easy to say yes to. Two templates and the follow-up."
+        },
+        {
+          "type": "point",
+          "kicker": "Before you write",
+          "title": "Four rules",
+          "body": "- Under 100 words. They read it on a phone between meetings.\n- Lead with what you share: school, club, hometown or group.\n- One ask: a 15-minute call.\n- Offer two specific times in their time zone."
+        },
+        {
+          "type": "template",
+          "kicker": "Template 1",
+          "title": "Alumni at a bank",
+          "subject": "[School] sophomore, quick question about [Group]",
+          "mail": "Hi [First name],\n\nI’m a sophomore at [School] studying [major] and recruiting for investment banking. I saw you went from [School] to [Bank]'s [Group] team and would value 15 minutes to hear how you made that move.\n\nWould [Tue 4pm] or [Thu 12pm] ET work? Happy to work around your schedule.\n\nThanks,\n[Name]",
+          "note": "Swap in one detail only they have: their group, a deal, their old club."
+        },
+        {
+          "type": "template",
+          "kicker": "Template 2",
+          "title": "No shared school",
+          "subject": "Question about [Bank]'s [City] office",
+          "mail": "Hi [First name],\n\nI’m a [year] at [School] working toward a summer analyst role. I read about [Bank]'s work on [deal or sector], and your path from [prior role] stood out.\n\nWould you be open to a 15-minute call? [Mon 5pm] or [Wed 1pm] ET would work on my end.\n\nThank you,\n[Name]"
+        },
+        {
+          "type": "template",
+          "kicker": "Follow-up",
+          "title": "No reply after a week",
+          "subject": "Re: [original subject]",
+          "mail": "Hi [First name],\n\nFollowing up in case this got buried. Still glad to work around your schedule; even 10 minutes would help.\n\nThanks,\n[Name]",
+          "note": "Up to two follow-ups, a week apart. Then move on."
+        },
+        {
+          "type": "compare",
+          "kicker": "Subject lines",
+          "title": "Subject lines that get opened",
+          "left_label": "Skip",
+          "right_label": "Use",
+          "rows": [
+            [
+              "Networking opportunity",
+              "[School] sophomore, question about [Group]"
+            ],
+            [
+              "Hello!",
+              "Fellow [Club] member at [School]"
+            ],
+            [
+              "Internship inquiry",
+              "Quick question about your move to [Bank]"
+            ]
+          ]
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Most cold emails go unanswered because they make a busy person do work.\n\nA good one is under 100 words, leads with what you share, asks for 15 minutes and offers two times. Templates are on slides 3 to 5. Keep a tracker so every follow-up goes out on time.\n\nComment TIMELINE and you’ll get the free timeline, with three more email templates inside.",
+      "hashtags": [
+        "#investmentbanking",
+        "#networking",
+        "#coldemail",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p04",
+      "date": "2026-12-29",
+      "pillar": "Timeline",
+      "audience": "Freshmen",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Freshmen",
+          "title": "Six things to finish ==before sophomore fall==",
+          "sub": "Freshman year won’t get you the offer. It decides whether you’re in the running."
+        },
+        {
+          "type": "point",
+          "kicker": "Freshman checklist",
+          "num": "1",
+          "title": "Protect your GPA",
+          "body": "Banks screen on it, and it’s the one number you can’t fix later. A rough freshman year follows your cumulative GPA into sophomore recruiting."
+        },
+        {
+          "type": "point",
+          "kicker": "Freshman checklist",
+          "num": "2",
+          "title": "Join the finance club this semester",
+          "body": "Good clubs teach technicals, run mock interviews and keep alumni lists. Some have their own applications, so check the deadlines now."
+        },
+        {
+          "type": "point",
+          "kicker": "Freshman checklist",
+          "num": "3",
+          "title": "Learn the three statements",
+          "body": "Income statement, balance sheet, cash flow statement, and how one change moves all three. Most technical questions start here."
+        },
+        {
+          "type": "point",
+          "kicker": "Freshman checklist",
+          "num": "4",
+          "title": "Have ten conversations by May",
+          "body": "Alumni at banks, juniors who just recruited, seniors in your club. Ask what they wish they’d done freshman year, and keep notes in a tracker."
+        },
+        {
+          "type": "point",
+          "kicker": "Freshman checklist",
+          "num": "5",
+          "title": "Apply to freshman programs",
+          "body": "Some banks run programs for first-years, like the Goldman Sachs Possibilities Series, Morgan Stanley Early Insights and BNY Freshman Jumpstart.",
+          "note": "Eligibility and dates change every year. Check each bank’s student page in early spring."
+        },
+        {
+          "type": "point",
+          "kicker": "Freshman checklist",
+          "num": "6",
+          "title": "Work somewhere real this summer",
+          "body": "Wealth management, a small fund, a local bank or a startup’s finance team all count. What matters is a resume bullet with a number in it."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Freshman year won’t get you an investment banking offer. It decides whether you’re in the running when recruiting starts sophomore fall.\n\nSix things, none of them expensive: GPA, the finance club, the three statements, ten conversations, freshman programs and a summer job with real responsibility.\n\nProgram names and dates change every year, so check each bank’s student page in early spring.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#collegefreshman",
+        "#ibrecruiting",
+        "#financecareers",
+        "#collegeadvice"
+      ]
+    },
+    {
+      "id": "p05",
+      "date": "2026-12-30",
+      "pillar": "Technicals",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Technicals",
+          "title": "“Walk me through a DCF” ==in five steps==",
+          "sub": "One of the most common valuation questions. An answer that takes about 60 seconds.",
+          "theme": "light"
+        },
+        {
+          "type": "point",
+          "kicker": "DCF",
+          "num": "1",
+          "title": "Project free cash flow",
+          "body": "Forecast unlevered free cash flow for five to ten years:\n\n**EBIT × (1 − tax rate) + D&A − capex − increase in net working capital**"
+        },
+        {
+          "type": "point",
+          "kicker": "DCF",
+          "num": "2",
+          "title": "Pick the discount rate",
+          "body": "Discount those cash flows at WACC, the blended cost of the company’s debt and equity. Unlevered cash flow is available to both, so you use both costs."
+        },
+        {
+          "type": "point",
+          "kicker": "DCF",
+          "num": "3",
+          "title": "Add a terminal value",
+          "body": "Capture the value beyond the forecast with one of two methods:\n\n- Perpetuity growth: final-year FCF × (1 + g) ÷ (WACC − g)\n- Exit multiple: final-year EBITDA × a comparable multiple"
+        },
+        {
+          "type": "point",
+          "kicker": "DCF",
+          "num": "4",
+          "title": "Discount and add it up",
+          "body": "Discount each year’s cash flow and the terminal value back to today. The sum is the company’s enterprise value."
+        },
+        {
+          "type": "point",
+          "kicker": "DCF",
+          "num": "5",
+          "title": "Bridge to a share price",
+          "body": "Subtract net debt and other non-equity claims to get equity value. Divide by diluted shares outstanding for an implied value per share."
+        },
+        {
+          "type": "point",
+          "kicker": "Say it out loud",
+          "title": "The 60-second version",
+          "body": "“A DCF values a company on the present value of its future cash flows. I project unlevered free cash flow for five to ten years, estimate a terminal value with a growth rate or an exit multiple, and discount both at WACC to get enterprise value. Then I subtract net debt and divide by diluted shares for a value per share.”"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "“Walk me through a DCF” is one of the most common technical questions in investment banking interviews. You want a clean 60-second answer, then the ability to go deeper on any step.\n\nProject unlevered free cash flow, discount at WACC, add a terminal value, sum to enterprise value, bridge to equity value per share. Practice slide 7 out loud until it sounds like you.\n\nThe Playbook has 60 technical questions with answers in this format. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#interviewprep",
+        "#dcf",
+        "#valuation",
+        "#financestudent"
+      ]
+    },
+    {
+      "id": "p06",
+      "date": "2026-12-31",
+      "pillar": "Timeline",
+      "audience": "Juniors",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Juniors",
+          "title": "No banking offer for this summer? ==Here’s the plan.==",
+          "sub": "Most big-bank summer 2027 classes are set. Other paths are still open."
+        },
+        {
+          "type": "point",
+          "kicker": "Where you are",
+          "title": "The big-bank wave already happened",
+          "body": "Bulge bracket and elite boutique summer 2027 programs took applications from late 2025 to early 2026, and those classes are largely full.\n\nSmaller banks and boutiques hire on their own schedules, and some keep posting into spring."
+        },
+        {
+          "type": "point",
+          "kicker": "Junior plan",
+          "num": "1",
+          "title": "Go after middle-market banks and boutiques",
+          "body": "Regional and boutique banks often recruit later and hire small classes. Network with their analysts directly. Many of these firms never post on the big job boards."
+        },
+        {
+          "type": "point",
+          "kicker": "Junior plan",
+          "num": "2",
+          "title": "Take the closest seat you can get",
+          "body": "These internships build the same skills and lead into banking:\n\n- Corporate banking\n- Big 4 transaction advisory or valuation\n- Equity research\n- Corporate development or FP&A"
+        },
+        {
+          "type": "point",
+          "kicker": "Junior plan",
+          "num": "3",
+          "title": "Recruit again senior fall",
+          "body": "Some banks, especially smaller ones, hire full-time analysts who didn’t intern with them. Your summer story will matter: what you built, what you learned and why banking."
+        },
+        {
+          "type": "point",
+          "kicker": "Junior plan",
+          "num": "4",
+          "title": "Keep the lateral move in mind",
+          "body": "Plenty of bankers start in an adjacent role and move into banking after a year or two. It’s slower, and it works."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Juniors without a summer 2027 banking offer: you’re behind the big-bank schedule, and you still have moves.\n\nSmaller banks and boutiques hire later. Corporate banking, Big 4 deals teams, equity research and corp dev internships build the same skills. Full-time recruiting senior fall and lateral moves after a year or two are real paths into banking.\n\nWaiting for next year’s postings is the one move that doesn’t work. Start the outreach this week.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#ibrecruiting",
+        "#financeinternship",
+        "#financecareers",
+        "#juniorinternship"
+      ]
+    },
+    {
+      "id": "p07",
+      "date": "2027-01-01",
+      "pillar": "Networking",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Networking",
+          "title": "The 20-minute coffee chat, ==minute by minute==",
+          "sub": "What to say, what to ask and how to end it so you get the next call."
+        },
+        {
+          "type": "timeline",
+          "kicker": "Structure",
+          "title": "How 20 minutes should go",
+          "rows": [
+            [
+              "0 to 2 min",
+              "Thank them. Your 30-second story: school, year, why banking."
+            ],
+            [
+              "2 to 12 min",
+              "Their path and their group. Let them talk."
+            ],
+            [
+              "12 to 17 min",
+              "Your specific questions about recruiting and the role."
+            ],
+            [
+              "17 to 20 min",
+              "Wrap up on time. Ask who else you should talk to."
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "Questions",
+          "title": "Ask about their path",
+          "body": "- What made you pick your group over the others?\n- What surprised you most in your first year?\n- What does a normal week look like when a deal is live?\n- What separates analysts who do well?"
+        },
+        {
+          "type": "point",
+          "kicker": "Questions",
+          "title": "Ask about recruiting",
+          "body": "- What did you do sophomore year that helped most?\n- How did you prepare for technicals?\n- What do you wish you’d known before your superday?\n- Is there anyone else you think I should talk to?"
+        },
+        {
+          "type": "compare",
+          "kicker": "Avoid",
+          "title": "Questions that waste the call",
+          "left_label": "Skip",
+          "right_label": "Ask instead",
+          "rows": [
+            [
+              "What does your bank do?",
+              "How is your group’s work split between M&A and financing?"
+            ],
+            [
+              "What’s the salary?",
+              "How are analysts staffed across deals?"
+            ],
+            [
+              "Can you get me an interview?",
+              "What would make someone stand out to your team?"
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "After",
+          "title": "Within 24 hours",
+          "body": "Send a short thank-you that mentions one specific thing they said. Log the call in your tracker with the date and any names they gave you."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "A coffee chat is 20 minutes. Spend most of it listening.\n\nOpen with a 30-second story, let them talk about their path, ask two or three specific questions, then end on time by asking who else you should speak with. That last question is how one call turns into three.\n\nThank-you email within 24 hours, with one detail from the call.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#networking",
+        "#coffeechat",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p08",
+      "date": "2027-01-02",
+      "pillar": "Industry",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Industry",
+          "title": "BB, EB, MM, boutique: ==what the labels mean==",
+          "sub": "Where you intern shapes your deals, your team and your hours. A quick map."
+        },
+        {
+          "type": "point",
+          "kicker": "Bulge bracket",
+          "title": "Bulge brackets",
+          "body": "The largest global banks. They advise on M&A and also raise debt and equity, trade and lend.\n\nExamples: Goldman Sachs, JPMorgan, Morgan Stanley, Bank of America, Citi.\n\n**Expect:** big analyst classes, big-name deals, specialized groups."
+        },
+        {
+          "type": "point",
+          "kicker": "Elite boutique",
+          "title": "Elite boutiques",
+          "body": "Advisory-focused firms that compete for the largest M&A mandates without the lending and trading arms.\n\nExamples: Evercore, Lazard, PJT Partners, Centerview, Moelis, Perella Weinberg.\n\n**Expect:** small classes, lean deal teams, lots of M&A."
+        },
+        {
+          "type": "point",
+          "kicker": "Middle market",
+          "title": "Middle-market banks",
+          "body": "Advise mid-sized companies, many of them owned by private equity firms. Deals are smaller, and analysts often see more of each one.\n\nExamples: Baird, Harris Williams, William Blair, Houlihan Lokey, Lincoln International.\n\n**Expect:** early responsibility, many sell-side deals."
+        },
+        {
+          "type": "point",
+          "kicker": "Boutique",
+          "title": "Regional and specialist boutiques",
+          "body": "Smaller firms focused on one region or one industry. Many hire a handful of analysts and recruit later than the big banks.\n\n**Expect:** hands-on work, less structure, a later timeline."
+        },
+        {
+          "type": "point",
+          "kicker": "The takeaway",
+          "title": "Apply across tiers",
+          "body": "A middle-market or boutique offer is a real banking job with real deal experience. Analysts move between tiers throughout their careers."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Bulge bracket, elite boutique, middle market, boutique. You’ll hear all four in every recruiting conversation.\n\nBulge brackets do everything and hire big classes. Elite boutiques focus on advisory with small teams. Middle-market banks advise smaller companies, many owned by private equity, and give analysts more of each deal. Boutiques go deep on one region or industry and often recruit later.\n\nApply across tiers. A middle-market offer is a real banking job.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#wallstreet",
+        "#ibrecruiting",
+        "#financecareers",
+        "#financestudent"
+      ]
+    },
+    {
+      "id": "p09",
+      "date": "2027-01-03",
+      "pillar": "Resume",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Resume",
+          "title": "The banker resume: ==rules for a fast skim==",
+          "sub": "One page, one format, numbers everywhere.",
+          "theme": "light"
+        },
+        {
+          "type": "point",
+          "kicker": "Format",
+          "title": "Use the standard format",
+          "body": "- One page, saved as a PDF with your full name in the file name\n- Education at the top while you’re in school\n- Then experience, leadership, and skills and interests\n- One font, consistent dates aligned on the right"
+        },
+        {
+          "type": "point",
+          "kicker": "Education",
+          "title": "What goes in education",
+          "body": "School, degree and expected graduation month. GPA: most students include it, and leaving it off invites the question. Coursework only if it’s finance or accounting. Test scores only if they’re strong."
+        },
+        {
+          "type": "point",
+          "kicker": "Bullets",
+          "title": "Every bullet: action, task, result",
+          "body": "Start with a strong verb. Say what you did in plain words. End with a number: dollars, hours, percent, rank or count.\n\nTwo to four bullets per role, most recent role first."
+        },
+        {
+          "type": "compare",
+          "kicker": "Bullets",
+          "title": "Same experience, stronger bullet",
+          "rows": [
+            [
+              "Worked on investment research for club",
+              "Pitched a $4B industrial at 9x EBITDA; club fund bought a $5,000 position"
+            ],
+            [
+              "Helped customers at the store",
+              "Trained 6 new hires and cut average checkout time 20% over the holiday season"
+            ]
+          ],
+          "note": "Examples for illustration. Use your real numbers."
+        },
+        {
+          "type": "point",
+          "kicker": "Cut",
+          "title": "Cut these",
+          "body": "- Objective statements\n- Photos and graphics\n- High school activities, unless truly exceptional\n- Skills like Microsoft Word\n- Anything you can’t talk about for two minutes"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "Banker resumes all look the same on purpose, which makes a sloppy one easy to spot.\n\nOne page. Education first while you’re in school. Every bullet starts with a verb and ends with a number. Interests at the bottom that someone could actually ask you about.\n\nThe Playbook includes a resume template and a bullet bank by experience type. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#resumetips",
+        "#ibrecruiting",
+        "#financecareers",
+        "#internshipsearch"
+      ]
+    },
+    {
+      "id": "p10",
+      "date": "2027-01-04",
+      "pillar": "Strategy",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Sophomores",
+          "title": "Five mistakes that ==cost sophomores interviews==",
+          "sub": "All of them fixable this month."
+        },
+        {
+          "type": "point",
+          "kicker": "Mistake",
+          "num": "1",
+          "title": "Waiting for the perfect resume",
+          "body": "Rolling review means a good application this week beats a great one next month. Get it to 90 percent, then apply."
+        },
+        {
+          "type": "point",
+          "kicker": "Mistake",
+          "num": "2",
+          "title": "Applying only to the famous ten",
+          "body": "Bulge brackets and elite boutiques take a small slice of a huge applicant pool. Add middle-market banks and boutiques to your list."
+        },
+        {
+          "type": "point",
+          "kicker": "Mistake",
+          "num": "3",
+          "title": "Networking only after applying",
+          "body": "A call before you apply gives someone a reason to remember your name when applications are reviewed. After is still worth it, just a step behind."
+        },
+        {
+          "type": "point",
+          "kicker": "Mistake",
+          "num": "4",
+          "title": "Saving technicals for later",
+          "body": "First rounds can come within days of applying. Learn the core accounting and valuation questions now, while you have time."
+        },
+        {
+          "type": "point",
+          "kicker": "Mistake",
+          "num": "5",
+          "title": "No tracker",
+          "body": "Thirty firms, sixty contacts, a dozen deadlines. Keep one sheet with every name, date and next step, and check it twice a week."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Five mistakes sophomores make during the main application wave, with the fix for each.\n\nThe big one is waiting. Most banks review on a rolling basis, so the same application is worth more in week one than in week five.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#sophomoreyear",
+        "#ibrecruiting",
+        "#summeranalyst",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p11",
+      "date": "2027-01-05",
+      "pillar": "Interviews",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Interviews",
+          "title": "“Why investment banking?” ==Answer it in 45 seconds.==",
+          "sub": "A structure that keeps it specific, short and yours."
+        },
+        {
+          "type": "point",
+          "kicker": "The structure",
+          "title": "Past, proof, future",
+          "body": "**Past:** the moment you got interested. Specific and short.\n\n**Proof:** what you did about it since: the club, coursework, an internship, conversations.\n\n**Future:** what you want from the job itself: the learning curve, the deal work, the skills."
+        },
+        {
+          "type": "compare",
+          "kicker": "Avoid",
+          "title": "Answers that sink you",
+          "rows": [
+            [
+              "I want to make a lot of money.",
+              "I want the steepest learning curve I can find in finance."
+            ],
+            [
+              "I love the fast-paced environment.",
+              "I liked working to a hard deadline on our club’s sell-side case."
+            ],
+            [
+              "Banking opens doors.",
+              "I want to understand how companies are bought, sold and financed."
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "Sample answer",
+          "title": "What it sounds like",
+          "body": "“My dad’s company was acquired when I was in high school, and I watched him spend a year on a process he barely understood. I joined our investment banking club freshman year, built my first DCF and talked to a dozen analysts. What keeps pulling me in is the learning curve: two years of seeing how companies are valued, financed and sold.”",
+          "note": "A sample. Use your own story."
+        },
+        {
+          "type": "point",
+          "kicker": "Test it",
+          "title": "Three checks",
+          "body": "- Could only you say it? If anyone could, add a detail.\n- Is it under 60 seconds out loud?\n- Does it end on the work itself?"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "“Why investment banking?” comes up in almost every interview, and most answers sound alike.\n\nUse past, proof, future: the moment you got interested, what you did about it, and what you want to learn on the job. Leave money and prestige out of it.\n\nThe Playbook has answer structures for the behavioral questions that come up most. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#interviewprep",
+        "#ibrecruiting",
+        "#financecareers",
+        "#behavioralinterview"
+      ]
+    },
+    {
+      "id": "p12",
+      "date": "2027-01-06",
+      "pillar": "Networking",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Networking",
+          "title": "Find 50 alumni at banks ==in 20 minutes==",
+          "sub": "The search most students never run."
+        },
+        {
+          "type": "point",
+          "kicker": "Step",
+          "num": "1",
+          "title": "Use LinkedIn’s alumni tool",
+          "body": "Open your school’s LinkedIn page and go to Alumni. Filter by where they work and what they do. You get a list of real people in seconds."
+        },
+        {
+          "type": "point",
+          "kicker": "Step",
+          "num": "2",
+          "title": "Search bank by bank",
+          "body": "In LinkedIn search, type the bank’s name, “investment banking” and your school’s name, then filter to People. Repeat for every firm on your list."
+        },
+        {
+          "type": "point",
+          "kicker": "Step",
+          "num": "3",
+          "title": "Check your school’s own tools",
+          "body": "Career offices often run alumni databases with contact details, and finance clubs keep lists of members who went into banking. Ask the club’s seniors where to look."
+        },
+        {
+          "type": "point",
+          "kicker": "Step",
+          "num": "4",
+          "title": "Decide who to email first",
+          "body": "- Analysts and associates who graduated in the last five years\n- People from your club, major or hometown\n- Anyone in a group you’re curious about\n\nRecent grads remember recruiting, which makes for better calls."
+        },
+        {
+          "type": "point",
+          "kicker": "Step",
+          "num": "5",
+          "title": "Get the address right",
+          "body": "Ask your career office or club which email format each bank uses. No address? A short LinkedIn message works too."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "You don’t need connections to network into banking. You need a list.\n\nYour school’s LinkedIn Alumni page, filtered by company and function, shows every alum at a bank in a few minutes. Add your career office’s database and your club’s lists, then start with recent grads.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#networking",
+        "#linkedintips",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p13",
+      "date": "2027-01-07",
+      "pillar": "Technicals",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Technicals",
+          "title": "Enterprise value vs. equity value, ==in plain English==",
+          "sub": "Asked in first rounds everywhere. Here’s the version you can explain.",
+          "theme": "light"
+        },
+        {
+          "type": "point",
+          "kicker": "Equity value",
+          "title": "Equity value: what shareholders own",
+          "body": "For a public company: share price × diluted shares outstanding.\n\nIt’s the part of the company’s value that belongs to shareholders."
+        },
+        {
+          "type": "point",
+          "kicker": "Enterprise value",
+          "title": "Enterprise value: the whole business",
+          "body": "The value of the core operations to everyone with a claim on them: shareholders, lenders and other investors.\n\nThink of it as the price of buying the whole company, debt included and cash netted out."
+        },
+        {
+          "type": "point",
+          "kicker": "The bridge",
+          "title": "From one to the other",
+          "body": "**Enterprise value = equity value + debt + preferred stock + noncontrolling interest − cash**\n\nAdd the claims of other investors. Subtract cash, because it isn’t part of the operating business."
+        },
+        {
+          "type": "point",
+          "kicker": "Follow-up",
+          "title": "“Can equity value be higher than enterprise value?”",
+          "body": "Yes. A company with more cash than debt and other claims has an enterprise value below its equity value. Some cash-rich tech companies look like this."
+        },
+        {
+          "type": "point",
+          "kicker": "Follow-up",
+          "title": "“Why subtract cash?”",
+          "body": "Cash isn’t part of the operations you’re valuing, and a buyer effectively gets it back with the company. Enterprise value isolates the business itself."
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "Enterprise value vs. equity value is one of the first technical questions people get. Know the bridge cold.\n\nEquity value is what shareholders own. Enterprise value is the core business, available to every investor. To get from equity value to enterprise value, add debt, preferred stock and noncontrolling interest, then subtract cash.\n\nThe Playbook has the full 60-question technical bank. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#interviewprep",
+        "#valuation",
+        "#financestudent",
+        "#ibrecruiting"
+      ]
+    },
+    {
+      "id": "p14",
+      "date": "2027-01-08",
+      "pillar": "Interviews",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Interviews",
+          "title": "Recorded video interviews: ==how not to bomb one==",
+          "sub": "Many banks screen with one before a live round. Here’s how they work."
+        },
+        {
+          "type": "point",
+          "kicker": "How it works",
+          "title": "What it is",
+          "body": "A recorded interview you take on your own schedule. A question appears, you get a short time to think, then you record your answer. Nobody is on the other end.\n\nFormats vary by bank, so read every instruction screen."
+        },
+        {
+          "type": "point",
+          "kicker": "Setup",
+          "title": "Before you hit start",
+          "body": "- Camera at eye level\n- Light in front of you, plain wall behind\n- Wired internet or a strong signal\n- Dress like it’s in person"
+        },
+        {
+          "type": "point",
+          "kicker": "Answers",
+          "title": "Structure every answer",
+          "body": "Lead with the answer, give one example, close the loop. For behavioral questions, use situation, action, result.\n\nAim for about a minute. Short and clear beats long and wandering."
+        },
+        {
+          "type": "point",
+          "kicker": "Practice",
+          "title": "Practice on camera twice",
+          "body": "Record yourself answering the ten most common questions. Watch it back once with the sound off and once with your eyes closed. Your habits show up fast."
+        },
+        {
+          "type": "compare",
+          "kicker": "Common misses",
+          "title": "Small things that cost you",
+          "left_label": "Miss",
+          "right_label": "Fix",
+          "rows": [
+            [
+              "Reading notes off-screen",
+              "A few bullet points only, taped near the camera"
+            ],
+            [
+              "Watching your own face",
+              "Look at the lens"
+            ],
+            [
+              "Starting before you’re ready",
+              "Use all of the thinking time"
+            ]
+          ]
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "A lot of banks use recorded video interviews as an early screen. No interviewer, just you and a camera, which throws people off.\n\nSet up properly, structure every answer and practice on camera before the real one. Watching your recording back once is worth more than ten run-throughs in your head.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#interviewprep",
+        "#videointerview",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p15",
+      "date": "2027-01-09",
+      "pillar": "Resume",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Resume",
+          "title": "Weak bullet, ==strong bullet==: four rewrites",
+          "sub": "Same experience. Very different read.",
+          "theme": "light"
+        },
+        {
+          "type": "point",
+          "kicker": "The formula",
+          "title": "Verb, what you did, the number",
+          "body": "**Strong verbs:** built, analyzed, led, cut, grew, launched, modeled, negotiated.\n\n**Numbers:** dollars, percent, hours saved, people, rank, count.\n\nNo exact number? Estimate honestly and be ready to explain how."
+        },
+        {
+          "type": "compare",
+          "kicker": "Rewrites",
+          "title": "Club and school work",
+          "rows": [
+            [
+              "Member of student investment fund",
+              "Covered 4 industrials for a $250K student fund; led the pitch for its newest position"
+            ],
+            [
+              "Participated in case competition",
+              "Built an LBO model for a $300M target; team placed 2nd of 40"
+            ]
+          ],
+          "note": "Examples for illustration. Use your real numbers."
+        },
+        {
+          "type": "compare",
+          "kicker": "Rewrites",
+          "title": "Jobs outside finance",
+          "rows": [
+            [
+              "Server at local restaurant",
+              "Handled 30+ tables a night; trained 4 new servers on the ordering system"
+            ],
+            [
+              "Camp counselor",
+              "Ran the daily schedule for 25 campers; managed a $2,000 activity budget"
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "Final check",
+          "title": "Before you send it",
+          "body": "- Every bullet starts with a different strong verb\n- Every bullet has at least one number\n- No bullet runs past two lines\n- You can talk about each one for a minute"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "A resume bullet has one job: show you did something that mattered, with a number attached.\n\nVerb, what you did, the number. Club work, case competitions, restaurant shifts and camp jobs all work when the bullet is specific. The examples here are illustrations, so use your real numbers.\n\nThe Playbook includes a bullet bank for common student experiences. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#resumetips",
+        "#ibrecruiting",
+        "#internshipsearch",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p16",
+      "date": "2027-01-10",
+      "pillar": "News",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "The news",
+          "title": "Banks are hiring ==fewer juniors.== What it means for you.",
+          "sub": "What’s been reported, and how to adjust your plan."
+        },
+        {
+          "type": "point",
+          "kicker": "What’s reported",
+          "title": "The headlines",
+          "body": "- Goldman Sachs has discussed cutting junior investment banking hiring by at least 10 percent, including 2028 summer intern spots (Bloomberg, December 2026).\n- A McKinsey partner told Fortune in June 2026 that banks are cutting junior analyst classes by as much as two-thirds.\n- Banks point to productivity gains from AI tools."
+        },
+        {
+          "type": "point",
+          "kicker": "Context",
+          "title": "Banking still needs juniors",
+          "body": "Revelio Labs data shows junior roles shrinking later and more slowly in investment banking than in commercial and retail banking.\n\nThe analyst seat is still how banks train future dealmakers. The realistic plan is fewer seats."
+        },
+        {
+          "type": "point",
+          "kicker": "Adjust",
+          "num": "1",
+          "title": "Start earlier than you planned",
+          "body": "Fewer seats make early applications and early networking count for more. Build your timeline with less slack."
+        },
+        {
+          "type": "point",
+          "kicker": "Adjust",
+          "num": "2",
+          "title": "Know what the tools can’t do for you",
+          "body": "Interviews still test whether you understand accounting and valuation. A tool can draft a model; you have to know when it’s wrong."
+        },
+        {
+          "type": "point",
+          "kicker": "Adjust",
+          "num": "3",
+          "title": "Use AI the way an analyst would",
+          "body": "Summarize a 10-K, sanity-check a model’s logic, prep for a coffee chat. Be ready to say how you use these tools and where you double-check them."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Goldman Sachs has discussed cutting junior banker hiring by at least 10 percent, Bloomberg reported in December 2026, and banks keep pointing to AI tools that take on routine work.\n\nIt’s real, and the analyst seat isn’t going away. Revelio Labs data shows junior roles shrinking later and more slowly in investment banking than in commercial banking. For you, it means fewer seats: start earlier, know your technicals deeply and be fluent with the tools.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#wallstreet",
+        "#ainews",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p17",
+      "date": "2027-01-11",
+      "pillar": "Technicals",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Technicals",
+          "title": "“Walk me through ==the three statements==”",
+          "sub": "The question behind most accounting technicals.",
+          "theme": "light"
+        },
+        {
+          "type": "point",
+          "kicker": "Income statement",
+          "title": "Income statement",
+          "body": "Revenue and expenses over a period of time, ending in net income.\n\nRevenue less cost of goods sold is gross profit. Less operating expenses is operating income. Less interest and taxes is net income."
+        },
+        {
+          "type": "point",
+          "kicker": "Balance sheet",
+          "title": "Balance sheet",
+          "body": "A snapshot at a single point in time.\n\n**Assets = liabilities + shareholders’ equity**\n\nWhat the company owns, what it owes, and what’s left for the owners."
+        },
+        {
+          "type": "point",
+          "kicker": "Cash flow statement",
+          "title": "Cash flow statement",
+          "body": "Starts with net income, adds back non-cash charges and adjusts for working capital. Then come investing and financing activities.\n\nThe net change in cash flows to the cash line on the balance sheet."
+        },
+        {
+          "type": "point",
+          "kicker": "The links",
+          "title": "What interviewers listen for",
+          "body": "- Net income feeds retained earnings and the top of the cash flow statement\n- Depreciation lowers net income, gets added back as non-cash, and reduces PP&E\n- Ending cash on the cash flow statement becomes cash on the balance sheet"
+        },
+        {
+          "type": "point",
+          "kicker": "Say it out loud",
+          "title": "The 45-second answer",
+          "body": "“The income statement shows revenue and expenses over a period, ending in net income. The balance sheet shows assets, liabilities and equity at a point in time, and assets equal liabilities plus equity. The cash flow statement starts with net income, adjusts for non-cash items and working capital, adds investing and financing flows, and ends in the change in cash, which ties to the balance sheet.”"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "Most accounting technicals are some version of this one: how do the three statements work, and how do they connect?\n\nKnow what each statement shows, then the three links: net income, depreciation and cash. Practice the 45-second version on slide 6 until you can say it without notes.\n\nThe Playbook walks through 20 accounting questions in this format. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#accounting",
+        "#interviewprep",
+        "#financestudent",
+        "#ibrecruiting"
+      ]
+    },
+    {
+      "id": "p18",
+      "date": "2027-01-12",
+      "pillar": "Networking",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Networking",
+          "title": "They didn’t reply. ==Here’s what to send.==",
+          "sub": "When to send it, what to say and when to stop."
+        },
+        {
+          "type": "timeline",
+          "kicker": "Cadence",
+          "title": "The schedule",
+          "rows": [
+            [
+              "Day 0",
+              "Send the first email."
+            ],
+            [
+              "Day 7",
+              "A short follow-up in the same thread."
+            ],
+            [
+              "Day 14",
+              "One last note. Then move on."
+            ],
+            [
+              "Day 60+",
+              "Try again only with something new: a deal they did, or real news from you."
+            ]
+          ]
+        },
+        {
+          "type": "template",
+          "kicker": "Follow-up 1",
+          "title": "One week later",
+          "subject": "Re: [original subject]",
+          "mail": "Hi [First name],\n\nWanted to bump this in case it got buried. I know this time of year is busy, and even 10 minutes would help a lot.\n\nThanks,\n[Name]"
+        },
+        {
+          "type": "template",
+          "kicker": "Follow-up 2",
+          "title": "Two weeks later",
+          "subject": "Re: [original subject]",
+          "mail": "Hi [First name],\n\nOne last note so I don’t crowd your inbox. If a call isn’t possible, is there someone on your team who might have a few minutes?\n\nAppreciate it either way,\n[Name]"
+        },
+        {
+          "type": "point",
+          "kicker": "Mindset",
+          "title": "Silence usually means busy",
+          "body": "Analysts get buried during live deals, and a late reply is common. Keep the tone warm, keep it short and never guilt-trip.\n\nLog every send date so each follow-up goes out on time."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "No reply usually means busy, and the follow-up is where a lot of calls actually get booked.\n\nSame thread, one week later, two lines. One more a week after that, then move on. Come back in a couple of months only with something new to say.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#networking",
+        "#coldemail",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p19",
+      "date": "2027-01-13",
+      "pillar": "Interviews",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Interviews",
+          "title": "What actually happens ==at a superday==",
+          "sub": "The final round, from the first interview to the offer call."
+        },
+        {
+          "type": "point",
+          "kicker": "The format",
+          "title": "Back-to-back interviews",
+          "body": "A superday is the final round: several interviews in a row, usually with bankers at different levels, from analysts to managing directors. It can be in person or virtual, and some banks add a case or modeling test."
+        },
+        {
+          "type": "point",
+          "kicker": "The questions",
+          "title": "Expect a mix",
+          "body": "- Fit: your story, why banking, why this bank\n- Behavioral: teamwork, a failure, leadership\n- Technical: accounting, valuation, a deal you follow\n- Markets: what’s happening in M&A right now"
+        },
+        {
+          "type": "point",
+          "kicker": "Prep",
+          "title": "The week before",
+          "body": "- Re-read your resume and have a story for every line\n- Know two recent deals the bank worked on\n- Run the 20 most common technicals out loud\n- Prepare two questions for each interviewer"
+        },
+        {
+          "type": "point",
+          "kicker": "On the day",
+          "title": "Every conversation counts",
+          "body": "Treat the recruiter and the analyst walking you between rooms like interviewers. Each interview starts fresh, so leave a rough one behind when you walk into the next."
+        },
+        {
+          "type": "point",
+          "kicker": "After",
+          "title": "Offers can move fast",
+          "body": "Some banks call within a day or two, and offers can come with short deadlines. Rank the banks you’re interviewing with before your superdays start."
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "The superday is the final round: several interviews back to back with bankers from analyst to managing director.\n\nExpect fit, behavioral and technical questions, plus a market question. Prep the week before, treat every person you meet as part of the interview, and decide your preferences before offers start moving.\n\nThe Playbook has a full superday prep plan. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#superday",
+        "#interviewprep",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p20",
+      "date": "2027-01-14",
+      "pillar": "Strategy",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Non-target schools",
+          "title": "From a non-target school to IB: ==how it gets done==",
+          "sub": "It’s harder. Students still do it every year."
+        },
+        {
+          "type": "point",
+          "kicker": "The reality",
+          "title": "Fewer recruiters come to you",
+          "body": "Banks run on-campus recruiting at a limited set of schools. If yours isn’t on the list, your application goes through the online portal with everyone else. Networking is how you stand out there."
+        },
+        {
+          "type": "point",
+          "kicker": "Playbook",
+          "num": "1",
+          "title": "Start a semester earlier",
+          "body": "At target schools, clubs pull students into recruiting. You need your own calendar. Start networking freshman spring, sophomore fall at the latest."
+        },
+        {
+          "type": "point",
+          "kicker": "Playbook",
+          "num": "2",
+          "title": "Network twice as hard",
+          "body": "Aim for five to ten new contacts a week during sophomore fall. Start with your own school’s alumni: they know what you’re up against."
+        },
+        {
+          "type": "point",
+          "kicker": "Playbook",
+          "num": "3",
+          "title": "Start where your school is known",
+          "body": "Middle-market banks, regional offices and boutiques near campus often hire from local schools. A first banking internship anywhere makes the next one easier."
+        },
+        {
+          "type": "point",
+          "kicker": "Playbook",
+          "num": "4",
+          "title": "Make technicals your edge",
+          "body": "You can’t change the name of your school. You can be the most prepared person in every first round."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Coming from a school banks don’t recruit at is a real disadvantage. Students still break in every year, and they mostly do it the same way.\n\nStart earlier than your classmates, network harder, aim first at banks that already hire from your area, and be the best-prepared candidate on technicals.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#nontarget",
+        "#ibrecruiting",
+        "#networking",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p21",
+      "date": "2027-01-15",
+      "pillar": "Industry",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Industry",
+          "title": "Coverage vs. product groups, ==explained==",
+          "sub": "The two ways a bank organizes its bankers."
+        },
+        {
+          "type": "point",
+          "kicker": "Coverage",
+          "title": "Coverage groups own an industry",
+          "body": "Bankers who know one industry deeply and keep relationships with its companies.\n\nExamples: technology, healthcare, financial institutions (FIG), industrials, consumer and retail, energy, real estate."
+        },
+        {
+          "type": "point",
+          "kicker": "Product",
+          "title": "Product groups own a deal type",
+          "body": "Specialists in one kind of transaction who work across industries.\n\nExamples: M&A, equity capital markets (ECM), debt capital markets (DCM), leveraged finance, restructuring."
+        },
+        {
+          "type": "point",
+          "kicker": "Together",
+          "title": "On a deal, they team up",
+          "body": "A software company wants to buy a competitor. The tech coverage team owns the client relationship. The M&A team runs the process. If debt pays for it, leveraged finance joins."
+        },
+        {
+          "type": "point",
+          "kicker": "For interviews",
+          "title": "Have a reason for a group",
+          "body": "You don’t need a final answer as a sophomore. You do need a reason you’re curious about a group, ideally from a conversation you had with someone in it."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Banks organize bankers two ways. Coverage groups own an industry and its client relationships. Product groups own a type of deal and work across industries.\n\nOn a real deal they work together. Knowing the difference helps in interviews and in picking which analysts to reach out to.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#wallstreet",
+        "#ibrecruiting",
+        "#financecareers",
+        "#financestudent"
+      ]
+    },
+    {
+      "id": "p22",
+      "date": "2027-01-16",
+      "pillar": "Technicals",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Technicals",
+          "title": "“Depreciation goes up by ==$10.==” Walk it through.",
+          "sub": "The classic three-statement question, with a 25% tax rate.",
+          "theme": "light"
+        },
+        {
+          "type": "table",
+          "kicker": "Step 1",
+          "title": "Income statement",
+          "header": [
+            "Line",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Depreciation",
+              "+$10"
+            ],
+            [
+              "Operating income",
+              "−$10"
+            ],
+            [
+              "Taxes at 25%",
+              "−$2.50"
+            ],
+            [
+              "Net income",
+              "−$7.50"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "kicker": "Step 2",
+          "title": "Cash flow statement",
+          "header": [
+            "Line",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Net income",
+              "−$7.50"
+            ],
+            [
+              "Add back depreciation",
+              "+$10"
+            ],
+            [
+              "Cash from operations",
+              "+$2.50"
+            ],
+            [
+              "Net change in cash",
+              "+$2.50"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "kicker": "Step 3",
+          "title": "Balance sheet",
+          "header": [
+            "Line",
+            "Change"
+          ],
+          "rows": [
+            [
+              "Cash",
+              "+$2.50"
+            ],
+            [
+              "PP&E",
+              "−$10"
+            ],
+            [
+              "Total assets",
+              "−$7.50"
+            ],
+            [
+              "Retained earnings",
+              "−$7.50"
+            ],
+            [
+              "Liabilities + equity",
+              "−$7.50"
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "The insight",
+          "title": "Why cash goes up when an expense goes up",
+          "body": "Depreciation is a non-cash expense. It lowers taxable income, so the company pays $2.50 less in tax, while the $10 itself never leaves the bank.\n\nBoth sides of the balance sheet fall by $7.50, so it balances."
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "“Depreciation goes up by $10. Walk me through the three statements.” A classic, because it tests whether you understand non-cash expenses.\n\nWith a 25% tax rate: net income falls $7.50, cash rises $2.50, PP&E falls $10, and both sides of the balance sheet drop $7.50.\n\nThe Playbook has 20 accounting questions worked out like this. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#accounting",
+        "#interviewprep",
+        "#financestudent",
+        "#ibrecruiting"
+      ]
+    },
+    {
+      "id": "p23",
+      "date": "2027-01-17",
+      "pillar": "Interviews",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Interviews",
+          "title": "“Walk me through your resume” ==in 90 seconds==",
+          "sub": "Usually the first question. Tell it as a story."
+        },
+        {
+          "type": "point",
+          "kicker": "The rule",
+          "title": "A story about why banking",
+          "body": "Skip the line-by-line. Pick the moments that explain how you got here, in order, and end with why you’re in this interview today."
+        },
+        {
+          "type": "timeline",
+          "kicker": "The structure",
+          "title": "Four beats",
+          "rows": [
+            [
+              "Start",
+              "Where you’re from or how you got interested. One line."
+            ],
+            [
+              "Build",
+              "The two or three experiences that moved you toward finance."
+            ],
+            [
+              "Turn",
+              "The moment you chose banking specifically."
+            ],
+            [
+              "Now",
+              "Why this role, at this bank, right now."
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "Sample answer",
+          "title": "What it sounds like",
+          "body": "“I grew up in Columbus and started college planning on engineering. A friend brought me to our finance club, and pitching my first stock hooked me. I took accounting that spring, interned at a wealth management firm last summer, and kept asking about the deal side. A dozen conversations with analysts settled it: I want to learn how companies are valued and sold.”",
+          "note": "A sample. Use your own story."
+        },
+        {
+          "type": "point",
+          "kicker": "Checks",
+          "title": "Before you use it",
+          "body": "- 60 to 90 seconds out loud\n- Every beat points toward banking\n- It ends on why this bank, now\n- It sounds like you talking"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "“Walk me through your resume” is usually the first question, and it sets the tone for everything after.\n\nTell it as a story in four beats: where you started, what built your interest, when you chose banking, and why you’re in this interview today. Keep it to 90 seconds.\n\nThe Playbook has a fill-in worksheet for this answer. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#interviewprep",
+        "#behavioralinterview",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p24",
+      "date": "2027-01-18",
+      "pillar": "Timeline",
+      "audience": "Freshmen + sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Freshmen + sophomores",
+          "title": "Early insight programs, ==explained==",
+          "sub": "Short, early programs that put you on a bank’s radar before recruiting starts."
+        },
+        {
+          "type": "point",
+          "kicker": "What they are",
+          "title": "Programs for first- and second-years",
+          "body": "Banks run insight days, virtual series and short programs for students before junior-summer recruiting. You learn the business and meet bankers.\n\nSome offer early consideration for summer analyst roles. None guarantee one."
+        },
+        {
+          "type": "table",
+          "kicker": "Examples",
+          "title": "Programs students apply to",
+          "header": [
+            "Program",
+            "For"
+          ],
+          "rows": [
+            [
+              "Goldman Sachs Possibilities Series",
+              "Freshmen"
+            ],
+            [
+              "Morgan Stanley Early Insights",
+              "Freshmen, sophomores"
+            ],
+            [
+              "BNY Freshman Jumpstart",
+              "Freshmen"
+            ],
+            [
+              "Citi Early ID",
+              "Sophomores"
+            ],
+            [
+              "Lincoln International Job Shadow",
+              "Sophomores"
+            ]
+          ],
+          "note": "Names, eligibility and dates change every year. Check each bank’s student page."
+        },
+        {
+          "type": "timeline",
+          "kicker": "Timing",
+          "title": "When applications open",
+          "rows": [
+            [
+              "Fall",
+              "Many sophomore programs open between September and November and close within weeks."
+            ],
+            [
+              "Winter",
+              "Some spring programs open in January or February."
+            ],
+            [
+              "Spring",
+              "Several freshman programs take applications in the spring."
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "How to stand out",
+          "title": "Treat it like a real application",
+          "body": "Same resume standard, same reasons for the bank. Afterward, email the bankers you met within a day. That’s the network you’ll use when summer analyst applications open."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Freshmen and sophomores: banks run short programs for you before junior-summer recruiting starts. Insight days, virtual series, job shadows.\n\nThey won’t hand you an internship. They do teach you the business and put real bankers in your contacts, which is most of what sophomore recruiting runs on.\n\nNames, eligibility and dates change every year, so check each bank’s student page.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#collegefreshman",
+        "#sophomoreyear",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p25",
+      "date": "2027-01-19",
+      "pillar": "Industry",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "The job",
+          "title": "What a summer analyst ==actually does all day==",
+          "sub": "More Excel and PowerPoint than the movies suggest. The real list."
+        },
+        {
+          "type": "point",
+          "kicker": "The work",
+          "title": "Most of the day",
+          "body": "- Comparable company and precedent transaction analyses\n- Updating models and checking numbers\n- Building and fixing pitch book slides\n- Researching companies, industries and potential buyers\n- Pulling data from filings and databases"
+        },
+        {
+          "type": "point",
+          "kicker": "On a live deal",
+          "title": "When a deal is live",
+          "body": "Analysts help prepare marketing materials like the confidential information memorandum, keep the data room organized, track buyer lists and make sure dozens of documents say the same thing."
+        },
+        {
+          "type": "point",
+          "kicker": "Hours",
+          "title": "The hours are real",
+          "body": "Long weeks are normal, especially on live deals. Many banks have added protected time off or hour guidelines for juniors in recent years, and practice varies by bank and group."
+        },
+        {
+          "type": "point",
+          "kicker": "The return offer",
+          "title": "What you’re judged on",
+          "body": "- Accuracy: numbers that tie, slides without typos\n- Ownership: taking work on and following up\n- Learning speed: not making the same mistake twice\n- Fit: someone the team wants around on a late night"
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "The summer analyst job is mostly Excel, PowerPoint and research, done carefully and fast. On a live deal, add marketing materials, data rooms and buyer lists.\n\nReturn offers go to interns who are accurate, take ownership, learn quickly and are good to work with late at night. Knowing that before you interview helps your answers too.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#summeranalyst",
+        "#wallstreet",
+        "#financecareers",
+        "#ibrecruiting"
+      ]
+    },
+    {
+      "id": "p26",
+      "date": "2027-01-20",
+      "pillar": "Interviews",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Interviews",
+          "title": "“Why our bank?” ==Build it from three things.==",
+          "sub": "The answer every bank asks for and most students wing."
+        },
+        {
+          "type": "point",
+          "kicker": "Ingredient",
+          "num": "1",
+          "title": "People you spoke with",
+          "body": "Name your conversations: “Talking with two analysts in your industrials group, I kept hearing how early juniors get client time.” It proves you did the work."
+        },
+        {
+          "type": "point",
+          "kicker": "Ingredient",
+          "num": "2",
+          "title": "One specific thing about the bank",
+          "body": "A recent deal, a group’s strength, the size of the analyst class, a regional office. Pick something you could discuss if they ask a follow-up."
+        },
+        {
+          "type": "point",
+          "kicker": "Ingredient",
+          "num": "3",
+          "title": "Why it fits you",
+          "body": "Connect the bank’s specifics to your story: “I want to learn M&A on a lean team, and your middle-market sell-side work gives analysts a lot of ownership.”"
+        },
+        {
+          "type": "compare",
+          "kicker": "Rewrite",
+          "title": "Generic vs. specific",
+          "left_label": "Generic",
+          "right_label": "Specific",
+          "rows": [
+            [
+              "You’re a top bank with great deals.",
+              "Your role on the [deal] caught my eye, and an analyst walked me through his part in it."
+            ],
+            [
+              "I love the culture.",
+              "Every analyst I spoke with brought up the same mentorship program on their own."
+            ]
+          ]
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "“Why our bank?” is where generic answers get exposed. Every bank hears “great deals and great culture” all day.\n\nBuild yours from three things: the people you spoke with, one specific fact about the bank, and why it fits your story. Then be ready for the follow-up question.\n\nThe Playbook has a worksheet that builds this answer for each bank on your list. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#interviewprep",
+        "#behavioralinterview",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p27",
+      "date": "2027-01-21",
+      "pillar": "Networking",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Networking",
+          "title": "Your LinkedIn, ==through a banker’s eyes==",
+          "sub": "They’ll check it before they reply. Make it match your resume."
+        },
+        {
+          "type": "point",
+          "kicker": "Top of the page",
+          "title": "Photo and headline",
+          "body": "A clear, well-lit headshot. A plain headline, like “Economics at [your school] | Investment Banking Club”. Skip the slogans and emojis."
+        },
+        {
+          "type": "point",
+          "kicker": "Experience",
+          "title": "Match your resume",
+          "body": "Same titles, same dates, same numbers. A banker who sees two versions of the same job will notice."
+        },
+        {
+          "type": "point",
+          "kicker": "Ten-minute fixes",
+          "title": "Fix these today",
+          "body": "- A custom URL with your name\n- Education with your expected graduation date\n- Clubs and leadership roles listed\n- Turn off update notifications before editing, so your network isn’t pinged with every change"
+        },
+        {
+          "type": "point",
+          "kicker": "Messages",
+          "title": "When email isn’t an option",
+          "body": "A connection note is short, so make every word work: who you are, what you share, one question. If they accept, follow up once with a specific ask."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Before a banker replies to your email, there’s a good chance they look you up. Your LinkedIn should confirm what your resume says.\n\nA clear photo, a plain headline, experience that matches your resume line for line. Turn off update notifications before you edit everything at once.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#linkedintips",
+        "#networking",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p28",
+      "date": "2027-01-22",
+      "pillar": "Technicals",
+      "audience": "Sophomores",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Technicals",
+          "title": "Accretion/​dilution, ==in plain English==",
+          "sub": "Does a deal raise or lower the buyer’s earnings per share?",
+          "theme": "light"
+        },
+        {
+          "type": "point",
+          "kicker": "The question",
+          "title": "What it measures",
+          "body": "After an acquisition, is the buyer’s earnings per share higher (accretive) or lower (dilutive) than it would be without the deal? Bankers run this analysis for public buyers."
+        },
+        {
+          "type": "point",
+          "kicker": "The math",
+          "title": "Pro forma EPS",
+          "body": "**(Buyer net income + target net income ± deal adjustments) ÷ (buyer shares + new shares issued)**\n\nAdjustments include interest on new debt, interest lost on cash used and synergies, all after tax."
+        },
+        {
+          "type": "point",
+          "kicker": "The shortcut",
+          "title": "Compare yield to cost",
+          "body": "Target’s yield: its net income ÷ the purchase price.\n\nCost of each way to pay:\n- Cash: the after-tax interest it would have earned\n- Debt: the after-tax interest rate\n- Stock: the buyer’s earnings yield (1 ÷ P/E)\n\nIf the target’s yield beats the weighted cost, the deal is accretive."
+        },
+        {
+          "type": "point",
+          "kicker": "Quick check",
+          "title": "All-stock rule of thumb",
+          "body": "In an all-stock deal, if the buyer’s P/E is higher than the P/E it pays for the target, the deal is accretive, before synergies and other adjustments."
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "Accretion/dilution asks one thing: after the deal, is the buyer’s earnings per share higher or lower than it would have been?\n\nThe fast way to reason about it is yield versus cost. If what the buyer gets (the target’s earnings yield at the purchase price) beats what it pays (the after-tax cost of the cash, debt or stock it uses), the deal is accretive.\n\nThe Playbook covers the merger model questions that come up most. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#mergersandacquisitions",
+        "#interviewprep",
+        "#financestudent",
+        "#ibrecruiting"
+      ]
+    },
+    {
+      "id": "p29",
+      "date": "2027-01-23",
+      "pillar": "Strategy",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "System",
+          "title": "The ==six-hour== recruiting week",
+          "sub": "A weekly routine you can keep through midterms."
+        },
+        {
+          "type": "table",
+          "kicker": "The week",
+          "title": "Where the six hours go",
+          "header": [
+            "Block",
+            "Time",
+            "Output"
+          ],
+          "rows": [
+            [
+              "Outreach",
+              "1.5 hr",
+              "10 emails or LinkedIn notes"
+            ],
+            [
+              "Calls",
+              "1.5 hr",
+              "3 coffee chats, with notes"
+            ],
+            [
+              "Technicals",
+              "2 hr",
+              "One topic, practiced out loud"
+            ],
+            [
+              "Admin",
+              "1 hr",
+              "Tracker, follow-ups, thank-yous"
+            ]
+          ]
+        },
+        {
+          "type": "point",
+          "kicker": "Outreach",
+          "title": "Batch your emails",
+          "body": "Write ten on Sunday and schedule them for weekday mornings. Personalize one line in each; the template does the rest."
+        },
+        {
+          "type": "point",
+          "kicker": "Technicals",
+          "title": "One topic a week",
+          "body": "Week 1 accounting. Week 2 enterprise value. Week 3 DCF. Week 4 multiples. Say your answers out loud, because reading them isn’t the same."
+        },
+        {
+          "type": "point",
+          "kicker": "Tracker",
+          "title": "Run it from one sheet",
+          "body": "Columns: name, firm, group, how you found them, date emailed, follow-up due, call date, notes, next step. Ten minutes a week keeps anyone from slipping through."
+        },
+        {
+          "type": "cta",
+          "keyword": "TIMELINE"
+        }
+      ],
+      "caption": "Recruiting doesn’t need 20 hours a week. It needs six, every week, without skipping.\n\nOutreach, calls, technicals and admin, in fixed blocks. Ten emails and three calls a week add up to well over a hundred conversations started across a school year.\n\nComment TIMELINE and the free month-by-month timeline lands in your DMs.",
+      "hashtags": [
+        "#investmentbanking",
+        "#productivity",
+        "#ibrecruiting",
+        "#networking",
+        "#financecareers"
+      ]
+    },
+    {
+      "id": "p30",
+      "date": "2027-01-24",
+      "pillar": "Networking",
+      "audience": "All",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Networking",
+          "title": "After the call: the thank-you ==and the ask==",
+          "sub": "How a good conversation turns into someone vouching for you."
+        },
+        {
+          "type": "template",
+          "kicker": "Within 24 hours",
+          "title": "The thank-you",
+          "subject": "Thank you, [First name]",
+          "mail": "Hi [First name],\n\nThanks again for your time today. Your point about [something specific they said] changed how I’m approaching [recruiting or the group].\n\nI’ll keep you posted as I prepare. Have a great week.\n\nBest,\n[Name]"
+        },
+        {
+          "type": "point",
+          "kicker": "Stay on the radar",
+          "title": "The update email",
+          "body": "Four to six weeks later, send two lines: what you did with their advice and one result. It shows you listened, and it keeps you in mind for when applications open."
+        },
+        {
+          "type": "template",
+          "kicker": "The ask",
+          "title": "When you apply",
+          "subject": "Applying to [Bank]'s summer analyst program",
+          "mail": "Hi [First name],\n\nI just applied to [Bank]'s summer analyst program for [office or group]. Our conversation in [month] was a big part of why.\n\nIf you think it’s appropriate, I’d be grateful if you passed my name along to the recruiting team. Either way, thank you for the help.\n\nBest,\n[Name]"
+        },
+        {
+          "type": "point",
+          "kicker": "Rules",
+          "title": "Ask only when it’s earned",
+          "body": "- At least one real conversation first\n- Make it easy to say no\n- Attach your resume and the exact posting\n- Thank them whatever they decide"
+        },
+        {
+          "type": "cta",
+          "keyword": "PLAYBOOK"
+        }
+      ],
+      "caption": "The call is half of networking. What you send afterward decides whether anyone remembers you when applications open.\n\nThank-you within 24 hours with one specific detail. A two-line update a month later. When you apply, a polite ask with your resume attached and an easy way to say no.\n\nThe Playbook has every networking template in one place. Comment PLAYBOOK for the link to the full Playbook.",
+      "hashtags": [
+        "#investmentbanking",
+        "#networking",
+        "#coldemail",
+        "#ibrecruiting",
+        "#financecareers"
+      ]
+    }
+  ]
+}

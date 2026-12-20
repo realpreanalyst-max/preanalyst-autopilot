@@ -1,0 +1,36 @@
+{
+  "id": "p28",
+  "hash": "5de8134c5270ca11",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Slide 1 of 6. Technicals Accretion/​dilution, in plain English Does a deal raise or lower the buyer’s earnings per share?",
+      "scale": 1.06
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Slide 2 of 6. What it measures After an acquisition, is the buyer’s earnings per share higher (accretive) or lower (dilutive) than it would be without the deal? Bankers run this analysis for public buyers.",
+      "scale": 1.22
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Slide 3 of 6. Pro forma EPS (Buyer net income + target net income ± deal adjustments) ÷ (buyer shares + new shares issued) Adjustments include interest on new debt, interest lost on cash used and synergies, all after tax.",
+      "scale": 1.22
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Slide 4 of 6. Compare yield to cost Target’s yield: its net income ÷ the purchase price. Cost of each way to pay: Cash: the after-tax interest it would have earned Debt: the after-tax interest rate Stock: the buyer’s earnings yield (1 ÷ P/E) If the target’s yield beats the weighted cost, the deal is accretive.",
+      "scale": 1.22
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Slide 5 of 6. All-stock rule of thumb In an all-stock deal, if the buyer’s P/E is higher than the P/E it pays for the target, the deal is accretive, before synergies and other adjustments.",
+      "scale": 1.22
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Slide 6 of 6. Comment PLAYBOOK Get the link to the Pre-Analyst Playbook: networking scripts, the resume, 60 technicals and the tracker. Send this to the friend recruiting with you. Save it before application season gets loud.",
+      "scale": 1.06
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "p17",
+  "hash": "69c26c08ed2b51b1",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Slide 1 of 7. Technicals “Walk me through the three statements” The question behind most accounting technicals.",
+      "scale": 1.06
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Slide 2 of 7. Income statement Revenue and expenses over a period of time, ending in net income. Revenue less cost of goods sold is gross profit. Less operating expenses is operating income. Less interest and taxes is net income.",
+      "scale": 1.22
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Slide 3 of 7. Balance sheet A snapshot at a single point in time. Assets = liabilities + shareholders’ equity What the company owns, what it owes, and what’s left for the owners.",
+      "scale": 1.22
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Slide 4 of 7. Cash flow statement Starts with net income, adds back non-cash charges and adjusts for working capital. Then come investing and financing activities. The net change in cash flows to the cash line on the balance sheet.",
+      "scale": 1.22
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Slide 5 of 7. What interviewers listen for Net income feeds retained earnings and the top of the cash flow statement Depreciation lowers net income, gets added back as non-cash, and reduces PP&E Ending cash on the cash flow statement becomes cash on the balance sheet",
+      "scale": 1.22
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Slide 6 of 7. The 45-second answer “The income statement shows revenue and expenses over a period, ending in net income. The balance sheet shows assets, liabilities and equity at a point in time, and assets equal liabilities plus equity. The cash flow statement starts with net income, adjusts for non-cash items and working capital, adds investing and financing flows, and ends in the change in cash, which ties to the balance sheet.”",
+      "scale": 1.22
+    },
+    {
+      "file": "07.jpg",
+      "alt": "Slide 7 of 7. Comment PLAYBOOK Get the link to the Pre-Analyst Playbook: networking scripts, the resume, 60 technicals and the tracker. Send this to the friend recruiting with you. Save it before application season gets loud.",
+      "scale": 1.06
+    }
+  ]
+}

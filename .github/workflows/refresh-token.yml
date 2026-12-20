@@ -1,0 +1,24 @@
+name: Refresh Instagram token
+
+# Tokens from Meta's Unified login (EAA...) don't expire, so this job just reports that and succeeds.
+# Older Instagram-login tokens (IG...) expire after 60 days; for those it refreshes weekly (needs the GH_PAT secret).
+on:
+  schedule:
+    - cron: "41 15 * * 1"   # Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Refresh and store the token
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          REPO: ${{ github.repository }}
+        run: python3 scripts/refresh_token.py

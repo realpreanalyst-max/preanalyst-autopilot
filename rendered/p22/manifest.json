@@ -1,0 +1,36 @@
+{
+  "id": "p22",
+  "hash": "8699ab76de2efe7f",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Slide 1 of 6. Technicals “Depreciation goes up by $10.” Walk it through. The classic three-statement question, with a 25% tax rate.",
+      "scale": 1.06
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Slide 2 of 6. Income statement Depreciation - +$10 Operating income - −$10 Taxes at 25% - −$2.50 Net income - −$7.50",
+      "scale": 1.22
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Slide 3 of 6. Cash flow statement Net income - −$7.50 Add back depreciation - +$10 Cash from operations - +$2.50 Net change in cash - +$2.50",
+      "scale": 1.22
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Slide 4 of 6. Balance sheet Cash - +$2.50 PP&E - −$10 Total assets - −$7.50 Retained earnings - −$7.50 Liabilities + equity - −$7.50",
+      "scale": 1.22
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Slide 5 of 6. Why cash goes up when an expense goes up Depreciation is a non-cash expense. It lowers taxable income, so the company pays $2.50 less in tax, while the $10 itself never leaves the bank. Both sides of the balance sheet fall by $7.50, so it balances.",
+      "scale": 1.22
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Slide 6 of 6. Comment PLAYBOOK Get the link to the Pre-Analyst Playbook: networking scripts, the resume, 60 technicals and the tracker. Send this to the friend recruiting with you. Save it before application season gets loud.",
+      "scale": 1.06
+    }
+  ]
+}

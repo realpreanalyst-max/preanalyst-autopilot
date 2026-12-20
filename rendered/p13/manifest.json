@@ -1,0 +1,41 @@
+{
+  "id": "p13",
+  "hash": "996b3c4f188405ee",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Slide 1 of 7. Technicals Enterprise value vs. equity value, in plain English Asked in first rounds everywhere. Here’s the version you can explain.",
+      "scale": 1.06
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Slide 2 of 7. Equity value: what shareholders own For a public company: share price × diluted shares outstanding. It’s the part of the company’s value that belongs to shareholders.",
+      "scale": 1.22
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Slide 3 of 7. Enterprise value: the whole business The value of the core operations to everyone with a claim on them: shareholders, lenders and other investors. Think of it as the price of buying the whole company, debt included and cash netted out.",
+      "scale": 1.22
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Slide 4 of 7. From one to the other Enterprise value = equity value + debt + preferred stock + noncontrolling interest − cash Add the claims of other investors. Subtract cash, because it isn’t part of the operating business.",
+      "scale": 1.22
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Slide 5 of 7. “Can equity value be higher than enterprise value?” Yes. A company with more cash than debt and other claims has an enterprise value below its equity value. Some cash-rich tech companies look like this.",
+      "scale": 1.22
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Slide 6 of 7. “Why subtract cash?” Cash isn’t part of the operations you’re valuing, and a buyer effectively gets it back with the company. Enterprise value isolates the business itself.",
+      "scale": 1.22
+    },
+    {
+      "file": "07.jpg",
+      "alt": "Slide 7 of 7. Comment PLAYBOOK Get the link to the Pre-Analyst Playbook: networking scripts, the resume, 60 technicals and the tracker. Send this to the friend recruiting with you. Save it before application season gets loud.",
+      "scale": 1.06
+    }
+  ]
+}
