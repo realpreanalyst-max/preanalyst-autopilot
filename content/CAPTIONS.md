@@ -425,7 +425,7 @@ Comment TIMELINE and the free month-by-month timeline lands in your DMs.
 
 ## p28 · 2027-01-22
 
-**Accretion/dilution, in plain English**  
+**Accretion/​dilution, in plain English**  
 Technicals · Sophomores · 6 slides · images in `rendered/p28/`
 
 ```

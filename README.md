@@ -1,11 +1,12 @@
 # Pre-Analyst autopilot
 
-Posts one Instagram carousel a day for @preanalyst through Instagram's official API, with no server and no monthly bill. Everything runs on free GitHub Actions.
+Posts one Instagram carousel a day for @realpreanalyst through Instagram's official API, with no server and no monthly bill. Everything runs on free GitHub Actions.
 
 - `content/posts.json` is the queue: 30 posts, dated Dec 26, 2026 to Jan 24, 2027.
 - `rendered/` holds the finished 1080×1350 slides. They rebuild themselves when you edit a post.
 - `scripts/publish.py` posts the next due carousel every evening at about 7:23 pm New York time, with a backup run at about 9:53 pm in case GitHub skips the first.
 - `content/state.json` is the posting log. The workflow updates it after every post.
+- `scripts/dm_bot.py` answers comments every hour: anyone who comments TIMELINE or PLAYBOOK gets the matching Gumroad link by DM, once.
 - It works with the token new Meta apps get (Unified login, starts with `EAA`, never expires) and with older Instagram-login tokens (start with `IG`, refreshed weekly by a job).
 
 ## Setup, once (about 45 minutes)
@@ -51,6 +52,15 @@ git push -u origin main
 
 If the run is red, its summary says what to fix: a bad or expired token (make a new one, step 3.7), the account ID (step 4), images that don't load (the repo isn't public), or slides that show a different handle than the account (change `handle` in `config.json`).
 
+**7. Keyword DMs.** Every post ends with "Comment TIMELINE" or "Comment PLAYBOOK". The *Answer keyword comments* job sends the link by private reply, once per comment, within an hour. It ships switched off (`"dm": {"enabled": false}` in `config.json`) until the token can read comments and send messages:
+
+1. In the Meta app: **Use cases → Customize → API setup with Unified login → your configuration**, add `instagram_manage_comments` and `instagram_manage_messages`, then **Generate token** again and paste the new token into the `IG_ACCESS_TOKEN` secret.
+2. In the Instagram app: **Settings → Messages and story replies → Message controls → Connected tools → Allow access to messages**: on.
+3. **Actions → Answer keyword comments → Run workflow** with **Dry run** ticked. Green means it can read comments and lists who would get a DM.
+4. Set `"enabled": true` under `"dm"` in `config.json`.
+
+The links, the DM text and the rotating public replies are in `config.json` under `"dm"`. It sends one DM per person per post. It replaces ManyChat: don't run both, or people get two DMs. Instagram allows one private reply per comment, within 7 days of the comment, so a comment made while the job was off still gets its DM if the job is turned on within the week. `content/dm_state.json` logs which comments were answered, by id only.
+
 ## Day to day
 
 | You want to | Do this |
@@ -58,6 +68,8 @@ If the run is red, its summary says what to fix: a bad or expired token (make a 
 | Stop posting for a while | In `config.json` set `"paused": true`. Set it back to `false` to resume. |
 | Fix a typo on a slide | Edit `content/posts.json` on github.com. The slides re-render within a few minutes. |
 | See what went out | `content/state.json`, or the Actions tab. GitHub emails you if a run fails. |
+| See which comments got a DM | `content/dm_state.json`, or the *Answer keyword comments* runs in the Actions tab. |
+| Change the DM text or links | Edit `"dm"` in `config.json`. `{TIMELINE}` and `{PLAYBOOK}` in a message become the links. |
 | Move the schedule | `python3 scripts/reschedule.py --start 2027-01-02` (add `--every 2` for every other day). |
 | Post something now | Actions → Post to Instagram → Run workflow, untick Dry run, type the post id. |
 | Add more posts | Append to `content/posts.json` in the same format, or ask Claude for the next 30. |
@@ -89,7 +101,7 @@ To render on your own computer: `pip install -r requirements-render.txt`, then `
 - Instagram's API takes JPEG only, between 4:5 and 1.91:1, up to 10 items per carousel, and 100 API posts per 24 hours.
 - Instagram caps hashtags at 5 per post.
 - Licensed music can't be added through the API. If you repost a carousel as a Reel with trending audio, do it in the app.
-- This only uses official tools. No follow, like or comment bots: they break Instagram's terms and get accounts restricted.
+- This only uses official tools. No follow, like or comment bots: they break Instagram's terms and get accounts restricted. The DM job only messages people who asked for the link, once, through Instagram's private-reply API.
 
 ## Files
 
@@ -97,12 +109,14 @@ To render on your own computer: `pip install -r requirements-render.txt`, then `
 config.json                 handle, schedule settings, call-to-action text
 content/posts.json          the queue
 content/state.json          the posting log
+content/dm_state.json       which keyword comments got a DM (comment ids only)
 brand/                      template, CSS and fonts (SIL Open Font License)
 rendered/<id>/              slide images and alt text
 scripts/publish.py          posts the next carousel (standard library only)
+scripts/dm_bot.py           DMs the link to TIMELINE and PLAYBOOK comments (standard library only)
 scripts/render.py           turns posts.json into images
 scripts/refresh_token.py    renews IG-type tokens (EAA tokens don't expire)
 scripts/reschedule.py       re-dates the queue
-.github/workflows/          the three scheduled jobs
+.github/workflows/          the four scheduled jobs
 tests/                      offline tests: python3 -m unittest discover tests
 ```

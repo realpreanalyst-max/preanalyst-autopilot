@@ -180,13 +180,13 @@ class RealQueueTests(unittest.TestCase):
         def graph(ig, method, path, params=None, retries=2):
             self.assertEqual(ig.host, publish.FB_HOST)
             if path == "me/assigned_instagram_accounts":
-                return {"data": [{"id": "17841400000000001", "username": "preanalyst"}]}
+                return {"data": [{"id": "17841400000000001", "username": "realpreanalyst"}]}
             if path.endswith("content_publishing_limit"):
                 return {"data": [{"quota_usage": 0}]}
             raise publish.ApiError("unexpected call", {"code": 100})
         code, out = self.run_dry("2026-12-20", {"IG_ACCESS_TOKEN": "EAAtest", "GITHUB_ACTIONS": "true"}, graph)
         self.assertEqual(code, 0)
-        self.assertIn("connected to @preanalyst (account 17841400000000001) through graph.facebook.com", out)
+        self.assertIn("connected to @realpreanalyst (account 17841400000000001) through graph.facebook.com", out)
         self.assertNotIn("Warning", out)
 
     def test_dry_run_flags_a_token_that_cannot_publish(self):
@@ -206,7 +206,7 @@ class RealQueueTests(unittest.TestCase):
         code, out = self.run_dry("2026-12-20", {"IG_ACCESS_TOKEN": "EAAtest", "IG_USER_ID": "17841400000000001"},
                                  graph)
         self.assertEqual(code, 0)
-        self.assertIn("The slides say @preanalyst but this account is @preanalyst.ib", out)
+        self.assertIn("The slides say @realpreanalyst but this account is @preanalyst.ib", out)
 
 
 class FakeGraph(publish.Instagram):

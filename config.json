@@ -1,5 +1,5 @@
 {
-  "handle": "preanalyst",
+  "handle": "realpreanalyst",
   "brand_name": "Pre-Analyst",
   "timezone": "America/New_York",
   "paused": false,
@@ -23,5 +23,22 @@
       "send_line": "Send this to the friend recruiting with you.",
       "save_line": "Save it before application season gets loud."
     }
+  },
+  "dm": {
+    "enabled": false,
+    "links": {
+      "TIMELINE": "https://preanalyst.gumroad.com/l/timeline",
+      "PLAYBOOK": "https://preanalyst.gumroad.com/l/playbook"
+    },
+    "messages": {
+      "TIMELINE": "Here’s the Pre-Analyst Timeline: what to do each semester, freshman to junior, with this cycle’s dates. It’s free.\n\nGet the Timeline: {TIMELINE}",
+      "PLAYBOOK": "Here’s the Pre-Analyst Playbook: every networking template, the resume template and bullet bank, 60 technical questions with answers, a superday plan and the recruiting tracker. It’s $29.\n\nSee the Playbook: {PLAYBOOK}"
+    },
+    "public_reply": [
+      "Sent, check your DMs.",
+      "In your DMs now.",
+      "Done. Check message requests if you don’t see it."
+    ],
+    "lookback_days": 7
   }
 }

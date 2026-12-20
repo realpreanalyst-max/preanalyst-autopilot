@@ -1,0 +1,45 @@
+name: Answer keyword comments
+
+# Every hour: anyone who commented TIMELINE or PLAYBOOK in the last 7 days gets the link by DM, once.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: show who would get a DM, send nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-dm
+  cancel-in-progress: false
+
+jobs:
+  dm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: DM the link to keyword comments
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
+        run: python3 scripts/dm_bot.py
+
+      - name: Save the DM log
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain content/dm_state.json)" ]; then
+            git config user.name "preanalyst-autopilot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add content/dm_state.json
+            git commit -m "autopilot: update DM log"
+            git pull --rebase --autostash
+            git push
+          fi
