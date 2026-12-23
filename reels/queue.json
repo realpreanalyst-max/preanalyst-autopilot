@@ -9,6 +9,34 @@
     {
       "id": "profit-not-cash",
       "cover_seconds": 5.4
+    },
+    {
+      "id": "one-word",
+      "cover_seconds": 3.15
+    },
+    {
+      "id": "same-house",
+      "cover_seconds": 5.85
+    },
+    {
+      "id": "took-less",
+      "cover_seconds": 4.45
+    },
+    {
+      "id": "superday-lunch",
+      "cover_seconds": 3.45
+    },
+    {
+      "id": "depreciation-ten",
+      "cover_seconds": 4.55
+    },
+    {
+      "id": "bank-fee",
+      "cover_seconds": 3.35
+    },
+    {
+      "id": "wallet",
+      "cover_seconds": 4.83
     }
   ]
 }
