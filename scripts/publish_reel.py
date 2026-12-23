@@ -1,8 +1,8 @@
 """Post the next waiting reel from reels/queue.json. Runs from .github/workflows/reels.yml. Standard library only.
 
 A reel is a folder, reels/<id>/, holding reel.mp4 (1080x1920, H.264, AAC) and caption.txt.
-Each run posts at most one, oldest first: one a day, from "not_before" New York time ("12:00").
-Without "not_before" in the queue file it only leaves "hours_between" hours between two reels.
+Each run posts at most one, oldest first: one for each time in "times" (New York, ["12:00", "17:00"]).
+Two reels are always at least "hours_between" hours apart, so a late run never posts them back to back.
 Every reel goes out with Instagram's AI label. If Instagram won't take the label, the reel isn't posted.
 
 While Meta refuses the token, the run says so and stops without failing, so the reels go out by
@@ -39,18 +39,17 @@ def next_reel(queue: dict, state: dict, now: dt.datetime) -> tuple[dict | None, 
     waiting = [r for r in queue["reels"] if r["id"] not in done]
     if not waiting:
         return None, "Every reel in the queue is posted."
-    start = queue.get("not_before")
-    if start and now.strftime("%H:%M") < start:
-        return None, f"Next reel: {waiting[0]['id']}, today after {start}."
-    if done:
-        last = max(dt.datetime.fromisoformat(r["posted_at"].replace("+0000", "+00:00")) for r in done.values())
-        if start:
-            if last.astimezone(now.tzinfo).date() >= now.date():
-                return None, f"Next reel: {waiting[0]['id']}, tomorrow after {start}. One went out today."
-            return waiting[0], ""
-        ready = last + dt.timedelta(hours=queue.get("hours_between", 3))
+    posted = [dt.datetime.fromisoformat(r["posted_at"].replace("+0000", "+00:00")).astimezone(now.tzinfo) for r in done.values()]
+    times = queue.get("times")
+    if times:
+        due = sum(now.strftime("%H:%M") >= t for t in times)
+        today = sum(p.date() == now.date() for p in posted)
+        if today >= due:
+            return None, f"Next reel: {waiting[0]['id']}. {today} posted today, and reels go out at {', '.join(times)}."
+    if posted:
+        ready = max(posted) + dt.timedelta(hours=queue.get("hours_between", 3))
         if now < ready:
-            return None, f"Next reel: {waiting[0]['id']}, not before {ready.astimezone(now.tzinfo):%b %d, %I:%M %p}."
+            return None, f"Next reel: {waiting[0]['id']}, not before {ready:%b %d, %I:%M %p}."
     return waiting[0], ""
 
 

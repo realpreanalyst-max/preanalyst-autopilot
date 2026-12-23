@@ -40,14 +40,18 @@ class NextReel(unittest.TestCase):
         self.assertEqual(pr.next_reel(QUEUE, {"reels": {"a": posted(4)}}, NOW)[0]["id"], "b")
         self.assertIsNone(pr.next_reel(QUEUE, {"reels": {"a": posted(9), "b": posted(5)}}, NOW)[0])
 
-    def test_one_a_day_after_the_set_time(self):
+    def test_one_reel_for_each_time_of_day(self):
         ny = dt.timezone(dt.timedelta(hours=-5))
-        queue = {**QUEUE, "not_before": "12:00"}
-        at = lambda d, h: dt.datetime(2026, 12, d, h, 5, tzinfo=ny)  # noqa: E731
-        state = {"reels": {"a": {"posted_at": "2026-12-24T02:00:00+0000"}}}  # 9 PM on the 23rd in New York
-        self.assertIsNone(pr.next_reel(queue, state, at(23, 22))[0])
-        self.assertIsNone(pr.next_reel(queue, state, at(24, 11))[0])
-        self.assertEqual(pr.next_reel(queue, state, at(24, 12))[0]["id"], "b")
+        queue = {**QUEUE, "times": ["12:00", "17:00"], "reels": [{"id": x} for x in "abc"]}
+        at = lambda h, m=5: dt.datetime(2026, 12, 24, h, m, tzinfo=ny)  # noqa: E731
+        pick = lambda now, **done: (pr.next_reel(queue, {"reels": {k: {"posted_at": v.isoformat()} for k, v in done.items()}}, now)[0] or {}).get("id")  # noqa: E731
+        eve = at(12) - dt.timedelta(hours=15)
+        self.assertIsNone(pick(at(11), a=eve))
+        self.assertEqual(pick(at(12), a=eve), "b")
+        self.assertIsNone(pick(at(16), a=eve, b=at(12)))
+        self.assertEqual(pick(at(17), a=eve, b=at(12)), "c")
+        self.assertIsNone(pick(at(17), a=eve, b=at(16)))      # noon's went out late: keep the gap
+        self.assertIsNone(pick(at(23), a=at(12), b=at(17)))   # two is the most
 
     def test_reads_instagrams_own_time_format(self):
         self.assertEqual(pr.next_reel(QUEUE, {"reels": {"a": {"posted_at": "2026-12-23T01:00:00+0000"}}}, NOW)[0]["id"], "b")
