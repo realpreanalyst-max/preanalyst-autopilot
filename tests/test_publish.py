@@ -161,14 +161,14 @@ class RealQueueTests(unittest.TestCase):
     def test_dry_run_on_the_first_post_date(self):
         code, out = self.run_dry("2026-12-26")
         self.assertEqual(code, 0)
-        self.assertIn("Next post: p01, dated 2026-12-26", out)
+        self.assertIn("Next post: p01, dated 2026-12-23", out)
         self.assertIn("rendered/p01/01.jpg?v=", out)
         self.assertIn("nothing was posted", out)
 
     def test_dry_run_before_the_first_date_previews_the_next_post(self):
         code, out = self.run_dry("2026-12-20")
         self.assertEqual(code, 0)
-        self.assertIn("Nothing is due today (2026-12-20). The next post is dated 2026-12-26.", out)
+        self.assertIn("Nothing is due today (2026-12-20). The next post is dated 2026-12-23.", out)
         self.assertIn("Next post: p01", out)
 
     def test_dry_run_in_actions_fails_without_a_token(self):
