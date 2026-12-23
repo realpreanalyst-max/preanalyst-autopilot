@@ -1,0 +1,45 @@
+name: Post reels
+
+# Every hour: posts the next waiting reel in reels/queue.json, at most one per run. Does nothing when none is waiting.
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: check that Instagram accepts the next reel, post nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-reels
+  cancel-in-progress: false
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Post the next reel
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
+        run: python3 scripts/publish_reel.py
+
+      - name: Save the reel log
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain reels/state.json)" ]; then
+            git config user.name "preanalyst-autopilot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add reels/state.json
+            git commit -m "autopilot: update reel log"
+            git pull --rebase --autostash
+            git push
+          fi

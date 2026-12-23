@@ -103,6 +103,10 @@ To render on your own computer: `pip install -r requirements-render.txt`, then `
 - Licensed music can't be added through the API. If you repost a carousel as a Reel with trending audio, do it in the app.
 - This only uses official tools. No follow, like or comment bots: they break Instagram's terms and get accounts restricted. The DM job only messages people who asked for the link, once, through Instagram's private-reply API.
 
+## Reels
+
+`reels/queue.json` lists reels to post, in order. Each has a folder with `reel.mp4` and `caption.txt`. The *Post reels* job checks every hour, posts the next one with Instagram's AI label, and leaves 3 hours between two. While Meta refuses the token it waits and tries again, so nothing is lost. To stop it, set `"paused": true` in `config.json`.
+
 ## Files
 
 ```
