@@ -1,7 +1,9 @@
 {
   "hours_between": 3,
   "reels": [
-    {"id": "goldman-crowd", "cover_seconds": 5.0},
-    {"id": "profit-not-cash", "cover_seconds": 5.6}
+    {
+      "id": "goldman-crowd",
+      "cover_seconds": 5.0
+    }
   ]
 }
