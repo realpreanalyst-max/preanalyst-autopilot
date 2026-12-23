@@ -22,20 +22,48 @@
       "cover_seconds": 5.85
     },
     {
+      "id": "superday-lunch",
+      "cover_seconds": 3.45
+    },
+    {
       "id": "took-less",
       "cover_seconds": 4.45
     },
     {
-      "id": "superday-lunch",
-      "cover_seconds": 3.45
+      "id": "wrong-bank",
+      "cover_seconds": 2.88
+    },
+    {
+      "id": "five-dollar-stock",
+      "cover_seconds": 4.62
+    },
+    {
+      "id": "no-gpa",
+      "cover_seconds": 3.1
+    },
+    {
+      "id": "million-now",
+      "cover_seconds": 2.92
+    },
+    {
+      "id": "bank-fee",
+      "cover_seconds": 3.35
+    },
+    {
+      "id": "ipo-pop",
+      "cover_seconds": 6.48
+    },
+    {
+      "id": "pitch-a-deal",
+      "cover_seconds": 1.25
     },
     {
       "id": "depreciation-ten",
       "cover_seconds": 4.55
     },
     {
-      "id": "bank-fee",
-      "cover_seconds": 3.35
+      "id": "smaller-slice",
+      "cover_seconds": 3.95
     },
     {
       "id": "wallet",

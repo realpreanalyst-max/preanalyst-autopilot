@@ -1,0 +1,13 @@
+One stock costs $5. The other costs $500. Which company is bigger?
+
+You can't tell from the price. The $5 company has 10 billion shares, so it's worth $50 billion. The $500 company has 20 million shares, so it's worth $10 billion.
+
+Price times shares is market cap. Bankers use diluted shares, which also count options and other shares that could be created.
+
+Comment PLAYBOOK for the Pre-Analyst Playbook ($29, 60 technicals with answers), or get it here: preanalyst.gumroad.com/l/playbook
+
+Which one did you pick?
+
+The numbers are made up to keep the math simple. Voiceover is AI-generated. For education only, not investment advice.
+
+#marketcap #stockmarketbasics #investmentbanking #financeexplained #ibinterview
