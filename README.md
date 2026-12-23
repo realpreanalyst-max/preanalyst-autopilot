@@ -1,8 +1,8 @@
 # Pre-Analyst autopilot
 
-Posts one Instagram carousel a day for @realpreanalyst through Instagram's official API, with no server and no monthly bill. Everything runs on free GitHub Actions.
+Posts one Instagram carousel (evening) and one reel (midday) a day for @realpreanalyst through Instagram's official API, with no server and no monthly bill. Everything runs on free GitHub Actions.
 
-- `content/posts.json` is the queue: 30 posts, dated Dec 26, 2026 to Jan 24, 2027.
+- `content/posts.json` is the queue: 30 posts, dated Dec 23, 2026 to Jan 21, 2027.
 - `rendered/` holds the finished 1080×1350 slides. They rebuild themselves when you edit a post.
 - `scripts/publish.py` posts the next due carousel every evening at about 7:23 pm New York time, with a backup run at about 9:53 pm in case GitHub skips the first.
 - `content/state.json` is the posting log. The workflow updates it after every post.
@@ -105,7 +105,7 @@ To render on your own computer: `pip install -r requirements-render.txt`, then `
 
 ## Reels
 
-`reels/queue.json` lists reels to post, in order. Each has a folder with `reel.mp4` and `caption.txt`. The *Post reels* job checks every hour, posts the next one with Instagram's AI label, and leaves 3 hours between two. While Meta refuses the token it waits and tries again, so nothing is lost. To stop it, set `"paused": true` in `config.json`.
+`reels/queue.json` lists reels to post, in order. Each has a folder with `reel.mp4` and `caption.txt`. The *Post reels* job checks every hour, and posts the next one with Instagram's AI label: one a day, from the `not_before` time in that file (New York time). While Meta refuses the token it waits and tries again, so nothing is lost. To stop it, set `"paused": true` in `config.json`.
 
 ## Files
 

@@ -2,7 +2,7 @@
   "posts": [
     {
       "id": "p01",
-      "date": "2026-12-26",
+      "date": "2026-12-23",
       "pillar": "Timeline",
       "audience": "All",
       "slides": [
@@ -110,7 +110,7 @@
     },
     {
       "id": "p02",
-      "date": "2026-12-27",
+      "date": "2026-12-24",
       "expires": "2027-01-10",
       "pillar": "Timeline",
       "audience": "Sophomores",
@@ -208,7 +208,7 @@
     },
     {
       "id": "p03",
-      "date": "2026-12-28",
+      "date": "2026-12-25",
       "pillar": "Networking",
       "audience": "All",
       "slides": [
@@ -284,7 +284,7 @@
     },
     {
       "id": "p04",
-      "date": "2026-12-29",
+      "date": "2026-12-26",
       "pillar": "Timeline",
       "audience": "Freshmen",
       "slides": [
@@ -353,7 +353,7 @@
     },
     {
       "id": "p05",
-      "date": "2026-12-30",
+      "date": "2026-12-27",
       "pillar": "Technicals",
       "audience": "Sophomores",
       "slides": [
@@ -421,7 +421,7 @@
     },
     {
       "id": "p06",
-      "date": "2026-12-31",
+      "date": "2026-12-28",
       "pillar": "Timeline",
       "audience": "Juniors",
       "slides": [
@@ -481,7 +481,7 @@
     },
     {
       "id": "p07",
-      "date": "2027-01-01",
+      "date": "2026-12-29",
       "pillar": "Networking",
       "audience": "All",
       "slides": [
@@ -569,7 +569,7 @@
     },
     {
       "id": "p08",
-      "date": "2027-01-02",
+      "date": "2026-12-30",
       "pillar": "Industry",
       "audience": "All",
       "slides": [
@@ -625,7 +625,7 @@
     },
     {
       "id": "p09",
-      "date": "2027-01-03",
+      "date": "2026-12-31",
       "pillar": "Resume",
       "audience": "All",
       "slides": [
@@ -692,7 +692,7 @@
     },
     {
       "id": "p10",
-      "date": "2027-01-04",
+      "date": "2027-01-01",
       "pillar": "Strategy",
       "audience": "Sophomores",
       "slides": [
@@ -753,7 +753,7 @@
     },
     {
       "id": "p11",
-      "date": "2027-01-05",
+      "date": "2027-01-02",
       "pillar": "Interviews",
       "audience": "Sophomores",
       "slides": [
@@ -817,7 +817,7 @@
     },
     {
       "id": "p12",
-      "date": "2027-01-06",
+      "date": "2027-01-03",
       "pillar": "Networking",
       "audience": "All",
       "slides": [
@@ -878,7 +878,7 @@
     },
     {
       "id": "p13",
-      "date": "2027-01-07",
+      "date": "2027-01-04",
       "pillar": "Technicals",
       "audience": "Sophomores",
       "slides": [
@@ -935,7 +935,7 @@
     },
     {
       "id": "p14",
-      "date": "2027-01-08",
+      "date": "2027-01-05",
       "pillar": "Interviews",
       "audience": "Sophomores",
       "slides": [
@@ -1006,7 +1006,7 @@
     },
     {
       "id": "p15",
-      "date": "2027-01-09",
+      "date": "2027-01-06",
       "pillar": "Resume",
       "audience": "All",
       "slides": [
@@ -1076,7 +1076,7 @@
     },
     {
       "id": "p16",
-      "date": "2027-01-10",
+      "date": "2027-01-07",
       "pillar": "News",
       "audience": "All",
       "slides": [
@@ -1135,7 +1135,7 @@
     },
     {
       "id": "p17",
-      "date": "2027-01-11",
+      "date": "2027-01-08",
       "pillar": "Technicals",
       "audience": "Sophomores",
       "slides": [
@@ -1192,7 +1192,7 @@
     },
     {
       "id": "p18",
-      "date": "2027-01-12",
+      "date": "2027-01-09",
       "pillar": "Networking",
       "audience": "All",
       "slides": [
@@ -1261,7 +1261,7 @@
     },
     {
       "id": "p19",
-      "date": "2027-01-13",
+      "date": "2027-01-10",
       "pillar": "Interviews",
       "audience": "Sophomores",
       "slides": [
@@ -1317,7 +1317,7 @@
     },
     {
       "id": "p20",
-      "date": "2027-01-14",
+      "date": "2027-01-11",
       "pillar": "Strategy",
       "audience": "All",
       "slides": [
@@ -1377,7 +1377,7 @@
     },
     {
       "id": "p21",
-      "date": "2027-01-15",
+      "date": "2027-01-12",
       "pillar": "Industry",
       "audience": "All",
       "slides": [
@@ -1427,7 +1427,7 @@
     },
     {
       "id": "p22",
-      "date": "2027-01-16",
+      "date": "2027-01-13",
       "pillar": "Technicals",
       "audience": "Sophomores",
       "slides": [
@@ -1545,7 +1545,7 @@
     },
     {
       "id": "p23",
-      "date": "2027-01-17",
+      "date": "2027-01-14",
       "pillar": "Interviews",
       "audience": "Sophomores",
       "slides": [
@@ -1613,7 +1613,7 @@
     },
     {
       "id": "p24",
-      "date": "2027-01-18",
+      "date": "2027-01-15",
       "pillar": "Timeline",
       "audience": "Freshmen + sophomores",
       "slides": [
@@ -1702,7 +1702,7 @@
     },
     {
       "id": "p25",
-      "date": "2027-01-19",
+      "date": "2027-01-16",
       "pillar": "Industry",
       "audience": "All",
       "slides": [
@@ -1752,7 +1752,7 @@
     },
     {
       "id": "p26",
-      "date": "2027-01-20",
+      "date": "2027-01-17",
       "pillar": "Interviews",
       "audience": "Sophomores",
       "slides": [
@@ -1816,7 +1816,7 @@
     },
     {
       "id": "p27",
-      "date": "2027-01-21",
+      "date": "2027-01-18",
       "pillar": "Networking",
       "audience": "All",
       "slides": [
@@ -1866,7 +1866,7 @@
     },
     {
       "id": "p28",
-      "date": "2027-01-22",
+      "date": "2027-01-19",
       "pillar": "Technicals",
       "audience": "Sophomores",
       "slides": [
@@ -1917,7 +1917,7 @@
     },
     {
       "id": "p29",
-      "date": "2027-01-23",
+      "date": "2027-01-20",
       "pillar": "Strategy",
       "audience": "All",
       "slides": [
@@ -1993,7 +1993,7 @@
     },
     {
       "id": "p30",
-      "date": "2027-01-24",
+      "date": "2027-01-21",
       "pillar": "Networking",
       "audience": "All",
       "slides": [
