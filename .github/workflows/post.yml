@@ -1,53 +1,17 @@
 name: Post to Instagram
-
 on:
-  schedule:
-    # 00:23 UTC every day = 7:23 pm in New York in winter, 8:23 pm in summer.
-    - cron: "23 0 * * *"
-    # Backup run 2.5 hours later, in case GitHub skips the first. It posts nothing if the first one posted.
-    - cron: "53 2 * * *"
   workflow_dispatch:
     inputs:
-      dry_run:
-        description: "Dry run: check the setup and show the next post, post nothing"
-        type: boolean
-        default: true
-      post_id:
-        description: "Optional: post this id now, e.g. p05"
-        type: string
-        required: false
-
-permissions:
-  contents: write
-
-concurrency:
-  group: instagram-autopilot
-  cancel-in-progress: false
-
+      dry_run: {type: boolean, default: true}
+      post_id: {type: string, required: false}
+permissions: {contents: read}
 jobs:
-  post:
+  check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
-
-      - name: Publish the next due post
-        env:
+      - env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IMAGE_BASE_URL: ${{ vars.IMAGE_BASE_URL || format('https://raw.githubusercontent.com/{0}/{1}/', github.repository, github.ref_name) }}
-          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '1' || '0' }}
-          POST_ID: ${{ inputs.post_id }}
-        run: python3 scripts/publish.py
-
-      - name: Save the posting log
-        if: always()
-        run: |
-          if ! git diff --quiet -- content/state.json 2>/dev/null || [ -n "$(git status --porcelain content/state.json)" ]; then
-            git config user.name "preanalyst-autopilot"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add content/state.json
-            git commit -m "autopilot: update posting log"
-            git pull --rebase --autostash
-            git push
-          fi
+        run: python3 scripts/token_check.py
