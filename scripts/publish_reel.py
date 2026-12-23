@@ -29,6 +29,7 @@ STATE = REELS / "state.json"
 ACCESS_CODES = {3, 10, 190, 200}   # the token or its permissions are the problem, so retrying now won't help
 POLL_SECONDS = 8
 POLL_TRIES = 60
+RESCUE_TRIES = 8                   # about a minute, then push the file again: that wakes a stalled upload
 
 
 def next_reel(queue: dict, state: dict, now: dt.datetime) -> tuple[dict | None, str]:
@@ -54,8 +55,8 @@ def already_posted(ig: Instagram, ig_id: str, caption: str) -> dict | None:
     return None
 
 
-def upload(ig: Instagram, uri: str, video: Path) -> None:
-    """Send the file straight to Instagram. Its own processing can outlast the request, so the caller polls."""
+def upload(ig: Instagram, uri: str, video: Path) -> bool:
+    """Send the file straight to Instagram. False means it has the file but stopped waiting for its own processing."""
     size = video.stat().st_size
     req = urllib.request.Request(uri, data=video.read_bytes(), method="POST", headers={
         "Authorization": f"OAuth {ig.token}", "offset": "0", "file_size": str(size),
@@ -63,14 +64,26 @@ def upload(ig: Instagram, uri: str, video: Path) -> None:
     try:
         with urllib.request.urlopen(req, timeout=600) as r:
             r.read()
+        return True
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
         if "ProcessingFailedError" in body and "unauthorized" not in body:
             print("Instagram has the file and is still processing it.")
-            return
+            return False
         raise ApiError(f"The video upload failed: HTTP {e.code} {body[:300]}") from None
     except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
         raise ApiError(f"The video upload failed: {e}") from None
+
+
+def wait(ig: Instagram, container: str, tries: int) -> dict:
+    info: dict = {}
+    for n in range(tries):
+        info = ig.call("GET", container, {"fields": "status_code,status"})
+        if info.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
+            break
+        if n < tries - 1:
+            time.sleep(POLL_SECONDS)
+    return info
 
 
 def prepare(ig: Instagram, ig_id: str, reel: dict, caption: str, tries: int = 3) -> str:
@@ -82,12 +95,15 @@ def prepare(ig: Instagram, ig_id: str, reel: dict, caption: str, tries: int = 3)
             "thumb_offset": int(reel.get("cover_seconds", 1) * 1000)})
         uri = made.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{ig.version}/{made['id']}"
         try:
-            upload(ig, uri, REELS / reel["id"] / "reel.mp4")
-            for _ in range(POLL_TRIES):
-                info = ig.call("GET", made["id"], {"fields": "status_code,status"})
-                if info.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
-                    break
-                time.sleep(POLL_SECONDS)
+            video = REELS / reel["id"] / "reel.mp4"
+            clean = upload(ig, uri, video)
+            info = wait(ig, made["id"], POLL_TRIES if clean else RESCUE_TRIES)
+            if not clean and info.get("status_code") == "IN_PROGRESS":
+                try:
+                    upload(ig, uri, video)
+                except ApiError as e:  # being refused here is fine
+                    print(f"Second push: {e}")
+                info = wait(ig, made["id"], POLL_TRIES)
             if info.get("status_code") == "FINISHED":
                 return made["id"]
             why = info.get("status") or info.get("status_code") or "no answer"

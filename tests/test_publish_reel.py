@@ -90,6 +90,17 @@ class Main(unittest.TestCase):
         self.assertEqual(self.run_main(refuse), (0, {}))
         self.assertEqual(self.run_main(refuse, {"DRY_RUN": "1"})[0], 1)
 
+    def test_stalled_upload_gets_a_second_push(self):
+        class Stalled(FakeInstagram):
+            def call(self, method, path, params=None, retries=2):
+                if path == "box":
+                    return {"status_code": "FINISHED" if push.call_count > 1 else "IN_PROGRESS"}
+                return super().call(method, path, params, retries)
+        push = mock.Mock(return_value=False)
+        with mock.patch.multiple(pr, upload=push, REELS=self.dir), mock.patch.object(pr.time, "sleep"):
+            self.assertEqual(pr.prepare(Stalled(), "1", {"id": "a"}, "c"), "box")
+        self.assertEqual(push.call_count, 2)
+
 
 if __name__ == "__main__":
     unittest.main()
