@@ -68,6 +68,62 @@
     {
       "id": "wallet",
       "cover_seconds": 4.83
+    },
+    {
+      "id": "fluent-spanish",
+      "cover_seconds": 5.25
+    },
+    {
+      "id": "who-knows-the-number",
+      "cover_seconds": 3.15
+    },
+    {
+      "id": "biggest-weakness",
+      "cover_seconds": 2.55
+    },
+    {
+      "id": "gym-memberships",
+      "cover_seconds": 3.15
+    },
+    {
+      "id": "same-thank-you",
+      "cover_seconds": 2.97
+    },
+    {
+      "id": "debt-or-equity",
+      "cover_seconds": 3.05
+    },
+    {
+      "id": "intern-3am",
+      "cover_seconds": 5.33
+    },
+    {
+      "id": "four-certificates",
+      "cover_seconds": 3.73
+    },
+    {
+      "id": "where-else",
+      "cover_seconds": 2.52
+    },
+    {
+      "id": "starbucks-billion",
+      "cover_seconds": 2.28
+    },
+    {
+      "id": "any-questions",
+      "cover_seconds": 2.8
+    },
+    {
+      "id": "how-many-pizzas",
+      "cover_seconds": 3.25
+    },
+    {
+      "id": "already-sent",
+      "cover_seconds": 3.55
+    },
+    {
+      "id": "name-or-work",
+      "cover_seconds": 5.75
     }
   ]
 }
