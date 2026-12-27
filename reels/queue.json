@@ -46,60 +46,60 @@
       "cover_seconds": 2.92
     },
     {
+      "id": "four-certificates",
+      "cover_seconds": 3.73
+    },
+    {
       "id": "bank-fee",
       "cover_seconds": 3.35
-    },
-    {
-      "id": "ipo-pop",
-      "cover_seconds": 6.48
-    },
-    {
-      "id": "pitch-a-deal",
-      "cover_seconds": 1.25
-    },
-    {
-      "id": "depreciation-ten",
-      "cover_seconds": 4.55
-    },
-    {
-      "id": "smaller-slice",
-      "cover_seconds": 3.95
-    },
-    {
-      "id": "wallet",
-      "cover_seconds": 4.83
-    },
-    {
-      "id": "fluent-spanish",
-      "cover_seconds": 5.25
-    },
-    {
-      "id": "who-knows-the-number",
-      "cover_seconds": 3.15
-    },
-    {
-      "id": "biggest-weakness",
-      "cover_seconds": 2.55
-    },
-    {
-      "id": "gym-memberships",
-      "cover_seconds": 3.15
-    },
-    {
-      "id": "same-thank-you",
-      "cover_seconds": 2.97
-    },
-    {
-      "id": "debt-or-equity",
-      "cover_seconds": 3.05
     },
     {
       "id": "intern-3am",
       "cover_seconds": 5.33
     },
     {
-      "id": "four-certificates",
-      "cover_seconds": 3.73
+      "id": "ipo-pop",
+      "cover_seconds": 6.48
+    },
+    {
+      "id": "name-or-work",
+      "cover_seconds": 5.75
+    },
+    {
+      "id": "wallet",
+      "cover_seconds": 4.83
+    },
+    {
+      "id": "biggest-weakness",
+      "cover_seconds": 2.55
+    },
+    {
+      "id": "smaller-slice",
+      "cover_seconds": 3.95
+    },
+    {
+      "id": "same-thank-you",
+      "cover_seconds": 2.97
+    },
+    {
+      "id": "gym-memberships",
+      "cover_seconds": 3.15
+    },
+    {
+      "id": "fluent-spanish",
+      "cover_seconds": 5.25
+    },
+    {
+      "id": "pitch-a-deal",
+      "cover_seconds": 1.25
+    },
+    {
+      "id": "who-knows-the-number",
+      "cover_seconds": 3.15
+    },
+    {
+      "id": "depreciation-ten",
+      "cover_seconds": 4.55
     },
     {
       "id": "where-else",
@@ -114,16 +114,16 @@
       "cover_seconds": 2.8
     },
     {
-      "id": "how-many-pizzas",
-      "cover_seconds": 3.25
+      "id": "debt-or-equity",
+      "cover_seconds": 3.05
     },
     {
       "id": "already-sent",
       "cover_seconds": 3.55
     },
     {
-      "id": "name-or-work",
-      "cover_seconds": 5.75
+      "id": "how-many-pizzas",
+      "cover_seconds": 3.25
     }
   ]
 }
