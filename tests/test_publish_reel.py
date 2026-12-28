@@ -53,6 +53,18 @@ class NextReel(unittest.TestCase):
         self.assertIsNone(pick(at(17), a=eve, b=at(16)))      # noon's went out late: keep the gap
         self.assertIsNone(pick(at(23), a=at(12), b=at(17)))   # two is the most
 
+    def test_an_extra_goes_out_at_its_time_and_takes_no_slot(self):
+        ny = dt.timezone(dt.timedelta(hours=-5))
+        at = lambda h, m=5: dt.datetime(2026, 12, 28, h, m, tzinfo=ny)  # noqa: E731
+        queue = {**QUEUE, "times": ["12:00", "17:00"], "reels": [{"id": "a"}, {"id": "b"}, {"id": "c"}, {"id": "x", "extra_at": at(15, 0).isoformat()}]}
+        pick = lambda now, **done: (pr.next_reel(queue, {"reels": {k: {"posted_at": v.isoformat()} for k, v in done.items()}}, now)[0] or {}).get("id")  # noqa: E731
+        self.assertIsNone(pick(at(14), a=at(12)))
+        self.assertEqual(pick(at(15), a=at(12)), "x")
+        self.assertEqual(pick(at(17), a=at(12), x=at(16)), "b")          # an hour after the extra: the daily one still goes
+        self.assertEqual(pick(at(17), a=at(12)), "b")                    # both due: the daily one first
+        self.assertEqual(pick(at(18), a=at(12), b=at(17)), "x")
+        self.assertIsNone(pick(at(20), a=at(12), b=at(17), x=at(18)))
+
     def test_reads_instagrams_own_time_format(self):
         self.assertEqual(pr.next_reel(QUEUE, {"reels": {"a": {"posted_at": "2026-12-23T01:00:00+0000"}}}, NOW)[0]["id"], "b")
 

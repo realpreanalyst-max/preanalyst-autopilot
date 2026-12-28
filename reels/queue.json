@@ -124,6 +124,21 @@
     {
       "id": "how-many-pizzas",
       "cover_seconds": 3.25
+    },
+    {
+      "id": "on-the-couch",
+      "cover_seconds": 1.93,
+      "extra_at": "2026-12-28T14:30:00-05:00"
+    },
+    {
+      "id": "goldman-thirteenth",
+      "cover_seconds": 3.77,
+      "extra_at": "2026-12-28T18:15:00-05:00"
+    },
+    {
+      "id": "not-harvard",
+      "cover_seconds": 4.12,
+      "extra_at": "2026-12-28T21:15:00-05:00"
     }
   ]
 }

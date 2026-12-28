@@ -39,6 +39,21 @@ def next_reel(queue: dict, state: dict, now: dt.datetime) -> tuple[dict | None, 
     waiting = [r for r in queue["reels"] if r["id"] not in done]
     if not waiting:
         return None, "Every reel in the queue is posted."
+    # An extra has its own time ("extra_at") and goes out on top of the daily ones: it takes nobody's place and starts no gap.
+    extras = {r["id"] for r in queue["reels"] if r.get("extra_at")}
+    ready = [r for r in waiting if r.get("extra_at") and dt.datetime.fromisoformat(r["extra_at"]) <= now]
+    regular, why = next_regular({**queue, "reels": [r for r in queue["reels"] if r["id"] not in extras]},
+                                {k: v for k, v in done.items() if k not in extras}, now)
+    if regular or not ready:
+        return regular, why
+    return ready[0], ""
+
+
+def next_regular(queue: dict, done: dict, now: dt.datetime) -> tuple[dict | None, str]:
+    """The same answer for the daily reels alone."""
+    waiting = [r for r in queue["reels"] if r["id"] not in done]
+    if not waiting:
+        return None, "Every daily reel in the queue is posted."
     posted = [dt.datetime.fromisoformat(r["posted_at"].replace("+0000", "+00:00")).astimezone(now.tzinfo) for r in done.values()]
     times = queue.get("times")
     if times:
