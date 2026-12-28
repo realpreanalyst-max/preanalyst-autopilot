@@ -69,8 +69,12 @@ class KeywordTests(unittest.TestCase):
             self.assertEqual(dm_bot.find_keyword(text, self.KW), "TIMELINE", text)
 
     def test_ignores_longer_words(self):
-        for text in ("timelines", "mytimeline", "playbooks", "", None, "great post"):
+        for text in ("mytimeline", "deadline", "playback", "i love how these timelines look", "", None, "great post"):
             self.assertIsNone(dm_bot.find_keyword(text, self.KW), text)
+
+    def test_forgives_a_typo_in_a_short_comment(self):
+        for text in ("timline", "tiemline", "timelines", "time line pls"):
+            self.assertEqual(dm_bot.find_keyword(text, self.KW), "TIMELINE", text)
 
     def test_first_keyword_wins(self):
         self.assertEqual(dm_bot.find_keyword("playbook or timeline?", self.KW), "PLAYBOOK")

@@ -74,7 +74,8 @@ def parse_ts(value: str | None) -> dt.datetime | None:
 def find_keyword(text: str | None, keywords: list[str]) -> str | None:
     """The keyword that appears first in the comment, as a word of its own, in any case.
 
-    "TIMELINE", "timeline!!", "Timeline please" and "TIMELINE 🙏" match; "timelines" and "mytimeline" don't.
+    "TIMELINE", "timeline!!", "Timeline please" and "TIMELINE 🙏" match; "mytimeline" doesn't.
+    In a comment of up to three words, one typo or a split word ("timline", "play book") counts too.
     """
     if not text:
         return None
@@ -84,7 +85,25 @@ def find_keyword(text: str | None, keywords: list[str]) -> str | None:
         m = re.search(rf"(?<![A-Z0-9]){re.escape(kw.upper())}(?![A-Z0-9])", upper)
         if m and (best is None or m.start() < best[0]):
             best = (m.start(), kw)
-    return best[1] if best else None
+    if best:
+        return best[1]
+    words = re.findall(r"[A-Z0-9]+", upper)
+    if 0 < len(words) <= 3:  # a short comment with a typo ("timline", "play book", "timelines pls") is still a request
+        for w in [*words, *("".join(p) for p in zip(words, words[1:]))]:
+            for kw in keywords:
+                if _one_slip(w, kw.upper()):
+                    return kw
+    return None
+
+
+def _one_slip(a: str, b: str) -> bool:
+    """The same word, give or take one letter added, dropped, changed or swapped with its neighbor."""
+    if abs(len(a) - len(b)) > 1:
+        return False
+    i = 0
+    while i < min(len(a), len(b)) and a[i] == b[i]:
+        i += 1
+    return a[i + 1:] == b[i + 1:] or a[i + 1:] == b[i:] or a[i:] == b[i + 1:] or (a[i:i + 2] == b[i:i + 2][::-1] and a[i + 2:] == b[i + 2:])
 
 
 def message_for(keyword: str, dm: dict) -> str:
