@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # a run that waited for another one must see the log that one just saved
 
       - name: Post the next reel
         env:
