@@ -1,11 +1,11 @@
 name: Post to Instagram
 
 on:
-  schedule:
-    # 00:23 UTC every day = 7:23 pm in New York in winter, 8:23 pm in summer.
-    - cron: "23 0 * * *"
-    # Backup run 2.5 hours later, in case GitHub skips the first. It posts nothing if the first one posted.
-    - cron: "53 2 * * *"
+  # The nightly carousel stopped on Jan 1, 2027: the first nine reached 5 to 13 people each.
+  # To bring it back, put the schedule back here:
+  #   schedule:
+  #     - cron: "23 0 * * *"
+  #     - cron: "53 2 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

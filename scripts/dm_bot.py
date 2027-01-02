@@ -71,15 +71,22 @@ def parse_ts(value: str | None) -> dt.datetime | None:
         return None
 
 
+TOPICS = {"GPA", "WEAKNESS", "EMAIL", "QUESTIONS", "SUPERDAY", "TECHNICALS"}   # everyday words, so they only count when the comment is the request
+POLITE = set("A AN THE PLEASE PLS PLZ SEND SENT ME DM I WANT NEED CAN COULD GET HAVE YOU TO FOR CARD CARDS HI HEY THANKS THANK THX TY".split())
+
+
 def find_keyword(text: str | None, keywords: list[str]) -> str | None:
     """The keyword that appears first in the comment, as a word of its own, in any case.
 
     "TIMELINE", "timeline!!", "Timeline please" and "TIMELINE 🙏" match; "mytimeline" doesn't.
     In a comment of up to three words, one typo or a split word ("timline", "play book") counts too.
+    The TOPICS are words people also just use, so they count only when nothing else is said.
     """
     if not text:
         return None
     upper = text.upper()
+    topics = [k for k in keywords if k in TOPICS]
+    keywords = [k for k in keywords if k not in TOPICS]
     best: tuple[int, str] | None = None
     for kw in keywords:
         m = re.search(rf"(?<![A-Z0-9]){re.escape(kw.upper())}(?![A-Z0-9])", upper)
@@ -93,6 +100,11 @@ def find_keyword(text: str | None, keywords: list[str]) -> str | None:
             for kw in keywords:
                 if _one_slip(w, kw.upper()):
                     return kw
+    asked = [w for w in re.findall(r"[A-Z0-9]+", upper) if w not in POLITE]
+    if len(asked) == 1:  # "GPA", "gpa please", "can you send me the email"; not "my gpa is a 3.1"
+        for kw in topics:
+            if asked[0] == kw.upper() or (len(kw) > 4 and _one_slip(asked[0], kw.upper())):
+                return kw
     return None
 
 

@@ -1,12 +1,12 @@
 # Pre-Analyst autopilot
 
-Posts one Instagram carousel (evening) and two reels (midday and late afternoon) a day for @realpreanalyst through Instagram's official API, with no server and no monthly bill. Everything runs on free GitHub Actions.
+Posts two Instagram reels a day (midday and late afternoon) for @realpreanalyst through Instagram's official API, with no server and no monthly bill. Everything runs on free GitHub Actions.
 
 - `content/posts.json` is the queue: 30 posts, dated Dec 23, 2026 to Jan 21, 2027.
 - `rendered/` holds the finished 1080×1350 slides. They rebuild themselves when you edit a post.
-- `scripts/publish.py` posts the next due carousel every evening at about 7:23 pm New York time, with a backup run at about 9:53 pm in case GitHub skips the first.
+- `scripts/publish.py` posts the next carousel when someone runs **Post to Instagram** by hand. Its nightly schedule stopped on January 1, 2027: the first nine carousels reached 5 to 13 people each. The comment in `.github/workflows/post.yml` says how to bring it back.
 - `content/state.json` is the posting log. The workflow updates it after every post.
-- `scripts/dm_bot.py` answers comments every hour: anyone who comments TIMELINE or PLAYBOOK gets the matching Gumroad link by DM, once.
+- `scripts/dm_bot.py` answers comments every hour: anyone who comments TIMELINE or PLAYBOOK gets the matching Gumroad link by DM, once. GPA, WEAKNESS, EMAIL, QUESTIONS, SUPERDAY and TECHNICALS each send a free card, written out in the DM, with the Playbook link under it. Those six are everyday words, so they count only when the comment says nothing else.
 - It works with the token new Meta apps get (Unified login, starts with `EAA`, never expires) and with older Instagram-login tokens (start with `IG`, refreshed weekly by a job).
 
 ## Setup, once (about 45 minutes)
@@ -48,7 +48,7 @@ git push -u origin main
 
 **5. Only if your token starts with `IG`** (an older app with *API setup with Instagram login*): those tokens last 60 days. Create a fine-grained token at github.com/settings/personal-access-tokens with access to only this repository and the permission **Secrets: Read and write**, and save it as a third secret, `GH_PAT`. The "Refresh Instagram token" job then renews the Instagram token every Monday. With an `EAA` token, skip this; that job just reports there's nothing to refresh.
 
-**6. Dry run.** Repo → **Actions → Post to Instagram → Run workflow**, leave **Dry run** ticked → **Run workflow**. A green run means the token works, it reached the right account, and every slide loads from its public link; the summary names the next post and its date. Nothing is posted. After that it posts on its own every evening, starting on the first post's date.
+**6. Dry run.** Repo → **Actions → Post to Instagram → Run workflow**, leave **Dry run** ticked → **Run workflow**. A green run means the token works, it reached the right account, and every slide loads from its public link; the summary names the next post and its date. Nothing is posted. 
 
 If the run is red, its summary says what to fix: a bad or expired token (make a new one, step 3.7), the account ID (step 4), images that don't load (the repo isn't public), or slides that show a different handle than the account (change `handle` in `config.json`).
 

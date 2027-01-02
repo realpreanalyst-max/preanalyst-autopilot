@@ -79,6 +79,19 @@ class KeywordTests(unittest.TestCase):
     def test_first_keyword_wins(self):
         self.assertEqual(dm_bot.find_keyword("playbook or timeline?", self.KW), "PLAYBOOK")
 
+    def test_topic_words_count_only_as_a_request(self):
+        keys = list(json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())["dm"]["links"])
+        for text, want in {"GPA": "GPA", "gpa please 🙏": "GPA", "can you send me the email": "EMAIL", "technical": "TECHNICALS",
+                           "my gpa is a 3.1": None, "any questions?": None, "gas": None, "great questions, timeline": "TIMELINE"}.items():
+            self.assertEqual(dm_bot.find_keyword(text, keys), want, text)
+
+    def test_every_real_message_fits_in_a_dm(self):
+        dm = json.loads((Path(__file__).resolve().parent.parent / "config.json").read_text())["dm"]
+        for kw in dm["links"]:
+            text = dm_bot.message_for(kw, dm)
+            self.assertLessEqual(len(text.encode()), 1000, kw)  # Instagram's limit
+            self.assertIn(dm["links"][kw], text)
+
     def test_message_fills_links(self):
         self.assertEqual(dm_bot.message_for("TIMELINE", CFG["dm"]),
                          "Timeline: https://t.example/timeline / Playbook: https://t.example/playbook")
